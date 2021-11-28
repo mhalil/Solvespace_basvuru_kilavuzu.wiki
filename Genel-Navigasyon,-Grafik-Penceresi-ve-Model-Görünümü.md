@@ -28,7 +28,7 @@ Ortogonal (dikey) bir görünümde, koordinat (x, y veya z) eksenlerinden biri y
 Belirli bir noktanın, ekranın tam merkezinde olacak şekilde görüntü kaydırılmak istenirse, o noktayı seçin ve ardından `Görünüm → Noktayı Merkezde Görüntüle`  menü yolunu seçin (Kısayol tuşu  **`F4`** ‘tür). 
 X, Y ve Z koordinat eksenleri her zaman grafik penceresinin sol alt kısmında kırmızı, yeşil ve mavi olarak görüntülenir. Bu eksenler canlıdır: Yani diğer normallerle aynı şekilde fare ile vurgulanabilir ve seçilebilirler. (Bu, koordinat eksenlerinin ekranda her zaman kolayca erişilebilir olduğu anlamına gelir; Örneğin X eksenine paralel bir çizgiyi sınırlandırırken bundan faydalanabiliriz.) 
 
-## Ölçü (Boyut) Girişi ve Birimler
+## Olcu (Boyut) Girisi ve Birimler
 
 Ölçüler (Boyutlar), milimetre veya inç olarak görüntülenebilir. Milimetre ölçülerin ondalık kısmı (noktadan sonrası) her zaman iki basamakla (45.23) ve inç ölçüleri her zaman üç basamakla (1.781) görüntülenir. 
 
@@ -36,7 +36,7 @@ Mevcut görüntüleme (ölçü) birimlerini değiştirmek için `Görünüm → 
 
 Tüm ölçüler, geçerli görüntüleme birimlerine göre yazılır, belirtilir. Bir ölçü girilmesinin beklendiği çoğu yerde, tek bir sayı yerine aritmetiksel ifadeler ( örneğin; 4*20 + 7) girmek te mümkündür. 
 
-## Özellik Tarayıcısı (Penceresi)
+## Ozellik Penceresi (Tarayicisi)
 
 Özellik penceresi, bağımsız bir palet penceresi olarak görünür. Bu pencere, `Sekme (TAB)` tuşuna basılarak veya `Görünüm → Özellik Tarayıcısını Göster (View → Show Property Window)` seçilerek gösterilebilir veya gizlenebilir. Özellikler penceresi bir web tarayıcısı gibi çalışır. 
 Altı çizili metinler birer bağlantıdır. Bir bağlantıyı etkinleştirmek için `fare ile (Sol tuş)` tıklayın. Bağlantılar, özellik penceresindeki diğer sayfalara gitmek için kullanılabilir. Örneğin, "`home`" ekranı, çizimdeki grupların bir listesidir: 
@@ -54,7 +54,7 @@ Birden çok öğe seçilirse, özellik penceresi bazen hepsiyle ilgili bilgileri
 * İki nokta ve bir vektör: vektör boyunca yansıtılan noktalar arasındaki mesafe
 * İki düzlem yüzeyi: düzlem yüzleri arasındaki açı
 
-## Öğeleri Göster / Gizle
+## Ogeleri Goster / Gizle
 
 Çizim daha karmaşık hale geldikçe, gereksiz bilgileri gizlemek faydalı olabilir. SolveSpace bunu yapmak için birkaç farklı yol sunar.
 Özellik penceresinin üst kısmında bir dizi simge görünür. Bu simgeler, çizimdeki farklı öğeleri gizlemeyi ve göstermeyi mümkün kılar:
