@@ -4,5 +4,5 @@ Solvespace programının "başvuru kılavuzu"nu (https://solvespace.com/ref.pl) 
 
 Çalışma, Umarım sizler için faydalı olur.
 
-![Arabirim, arayüz]( https://raw.githubusercontent.com/mhalil/Solvespace_basvuru_kilavuzu/main/001%20Arabirim.png)
+![Arabirim, arayüz]( https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/001%20Arabirim.png)
 
