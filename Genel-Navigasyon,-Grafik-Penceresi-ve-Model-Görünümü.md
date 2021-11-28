@@ -27,3 +27,16 @@ Ortogonal (dikey) bir görünümde, koordinat (x, y veya z) eksenlerinden biri y
 
 Belirli bir noktanın, ekranın tam merkezinde olacak şekilde görüntü kaydırılmak istenirse, o noktayı seçin ve ardından `Görünüm → Noktayı Merkezde Görüntüle`  menü yolunu seçin (Kısayol tuşu  **`F4`** ‘tür). 
 X, Y ve Z koordinat eksenleri her zaman grafik penceresinin sol alt kısmında kırmızı, yeşil ve mavi olarak görüntülenir. Bu eksenler canlıdır: Yani diğer normallerle aynı şekilde fare ile vurgulanabilir ve seçilebilirler. (Bu, koordinat eksenlerinin ekranda her zaman kolayca erişilebilir olduğu anlamına gelir; Örneğin X eksenine paralel bir çizgiyi sınırlandırırken bundan faydalanabiliriz.) 
+
+## Ölçü (Boyut) Girişi ve Birimler
+
+Ölçüler (Boyutlar), milimetre veya inç olarak görüntülenebilir. Milimetre ölçülerin ondalık kısmı (noktadan sonrası) her zaman iki basamakla (45.23) ve inç ölçüleri her zaman üç basamakla (1.781) görüntülenir. 
+
+Mevcut görüntüleme (ölçü) birimlerini değiştirmek için `Görünüm → Ölçü Birimleri →  İnç / Milimetre cinsinden (Choose View → Dimensions Units → Inches/Millimeters)` menü yolunu kullanın. Bu, çizili olan modeli değiştirmez; Kullanıcı görüntülenen ölçü birimini inç’ten milimetreye değiştirirse, örneğin 1.0 olarak girilen ölçü, 25.40 olarak görüntüleniyor. 
+
+Tüm ölçüler, geçerli görüntüleme birimlerine göre yazılır, belirtilir. Bir ölçü girilmesinin beklendiği çoğu yerde, tek bir sayı yerine aritmetiksel ifadeler ( örneğin; 4*20 + 7) girmek te mümkündür. 
+
+## Özellik Tarayıcısı (Penceresi)
+
+Özellik penceresi, bağımsız bir palet penceresi olarak görünür. Bu pencere, `Sekme (TAB)` tuşuna basılarak veya `Görünüm → Özellik Tarayıcısını Göster (View → Show Property Window)` seçilerek gösterilebilir veya gizlenebilir. Özellikler penceresi bir web tarayıcısı gibi çalışır. 
+Altı çizili metinler birer bağlantıdır. Bir bağlantıyı etkinleştirmek için `fare ile (Sol tuş)` tıklayın. Bağlantılar, özellik penceresindeki diğer sayfalara gitmek için kullanılabilir. Örneğin, "`home`" ekranı, çizimdeki grupların bir listesidir: 
