@@ -19,3 +19,12 @@ Bu varlık bir nokta ve bir normal ile belirtilir. Nokta orijinini, normal ise o
 Bir çalışma düzlemi, 2d'de (2 boyutta) bir taslak çizmeyi mümkün kılar. Bir çalışma düzlemi etkinse, çizilen tüm öğeler o çalışma düzleminde bulunmalıdır.
 
 Açıkça çalışma düzlemleri oluşturmak neredeyse hiç gerekli değildir. Bunun yerine, Yeni Çalışma Düzlemi grubunda yeni bir taslak (çizim) oluşturun.
+
+## Çizgi Parçası
+Bu öğe, iki uç nokta (çizginin başlangıç ve bitiş noktaları) ile belirtilir. Bir çalışma düzlemi etkinse, iki uç nokta her zaman o çalışma düzleminde bulunur.
+
+Çizgi Parçası (Bölümü / Segmenti) oluşturmak için `Çizim → Çizgi Parçası`'nı seçin ve ardından çizginin bir uç noktasına sol tıklayın. Ardından fare düğmesini bırakın; diğer uç nokta şimdi sürükleniyor.
+
+Yeni oluşturulan çizgi parçasıyla bir bitiş noktası paylaşan başka bir çizgi parçası oluşturmak (çoklu çizgiden oluşan geometri üretmek) için tekrar sol tıklayın. Bu, kapalı çokgenler çizmenin hızlı bir yoludur.
+
+Çizgi parçaları çizmeyi durdurmak / sonlandırmak için `Escape` tuşuna basın veya `farenin sağ tuşu`na tıklayın. Otomatik bir kısıtlama eklenirse, SolveSpace yeni çizgi parçaları çizmeyi de durduracaktır. (Örneğin, art arda sol tıklayarak ve ardından son kez sol tıklamadan önce imleci başlangıç noktasının üzerine getirerek kapalı bir çokgen çizin. Çoklu çizginin bitiş noktası, başlangıç noktasında uzanacak şekilde sınırlandırılacaktır ve bir kısıtlama eklendiğinden, SolveSpace çizimi durduracaktır.)
