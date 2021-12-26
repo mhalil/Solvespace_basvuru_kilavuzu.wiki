@@ -64,3 +64,35 @@ Bu, çizgi ve yayın birleştiği yerde pürüzsüz bir görünüm oluşturacakt
 Komut uygulandığında çizgilerin ilk parçaları yapı çizgileri olacak ve yaya bağlanan iki yeni çizgi oluşturulacak. Yayın çapı (oluşan radyus çapı) daha sonra **Mesafe / Çap** veya **Eşit Uzunluk / Yarıçap** kısıtlamaları ile olağan şekilde sınırlandırılabilir.
 
 Varsayılan olarak, teğet yayın (radyus) yarıçapı otomatik olarak seçilir. Bunu değiştirmek için, hiçbir şey seçilmeden `Çizim → Noktada Teğet Yay`'ı seçin. Özellik penceresinde yarıçapın belirtilebileceği bir ekran görünecektir. Bu ekranda, komut sonrası, orijinal çizgilerin ve eğrilerin korunup korunmayacağını, korunacaksa yapı çizgileriyle değiştirilip değiştirilmeyeceğini (üzerlerine kısıtlamalar koymak istiyorsanız bu yararlı olabilir) veya silinip silinmeyeceğini belirtmek de mümkündür.
+
+## Kübik Bezier Eğri
+Bu öğe, en az iki eğri-üzerinde nokta ve her bir uçta bir eğri-dışı kontrol noktası ile belirtilir (yani toplamda eğri-dışı iki nokta [eğrinin başlangıç ve bitiş noktaları]). Yalnızca eğri-üzerinde iki nokta varsa, bu bir Bezier kübik bölümdür ve dört nokta tam olarak Bezier kontrol noktalarıdır.
+
+Eğri üzerinde daha fazla nokta varsa, bu, birden fazla Bezier kübik segmentten oluşan sürekli (C2) interpolasyonlu (Yani eğri birbirini sürekli şekilde takip eden ve keskin köşe, kırıklı yapı barındırmayan) eğri olduğunu gösterir. Bu kullanışlı bir eğri türüdür, çünkü bölümlerin birleştiği yerlerde bile her yerde pürüzsüz bir görünüme sahiptir.
+
+Bezier kübik spline oluşturmak için `Çizim → Bezier Kübik Eğri`'yi seçin. Ardından kübik parçanın bir uç noktasını belirtmek için `Farenin sol tuşu`na tıklayın. Fare düğmesini bırakıp fareyi hareket ettirdiğinizde; kübik segmentin diğer uç noktası  sürüklenir. Daha fazla eğri noktası eklemek için `farenin sol tuşu`na tıklayın. Eğriyi bitirmek için `Farenin sağ tuşu`na tıklayın veya ESC tuşuna basın.
+
+İki kontrol noktası başlangıçta uç noktalar arasındaki düz bir hat’ta yerleştirilir; bu, küpün başlangıçta düz bir çizgi olarak göründüğü anlamına gelir. İstenilen eğriyi oluşturmak için kontrol noktalarını sürükleyin.
+
+Kapalı bir eğri (teknik olarak, bir "periyodik eğri") oluşturmak için, eğriyi her zamanki gibi oluşturarak başlayın, eğri üzerinde ilave noktalar (yani yeni eğri parçaları) oluşturmak için `sol tıklayın`. Ardından fareyi eğrideki ilk noktanın üzerine getirin ve `sol tıklayın`. Eğri, ilk nokta da dahil olmak üzere her yerde C2 sürekliliğinde (yani pürüzsüz, kırıksız) olacak olan periyodik bir eğriye dönüştürülecektir.
+
+## TrueType Yazı Tipinde Metin
+Bu öğe, metnin her köşesinde bulunan dört nokta ile tanımlanır. Noktalar arasındaki mesafe metnin yüksekliğini ve genişliğini belirler; aralarındaki çizginin açısı metnin yönünü belirler ve konumları metnin konumunu belirler.
+
+Metni oluşturmak için `Çizim → TrueType Yazı Tipinde Metin` menü yolunu seçin (Kısayol tuşu `T`). Ardından metnin sol üst nokta konumunu belirtmek için  `farenin sol butonu` ile tıklayın. Fareyi hareket ettirdiğinizde Metnin sağ alt noktasının konumu sürüklenir; bu noktayı yerleştirmek / sabitlemek için tekrar `farenin sol butonu`na tıklayın.
+
+Metnin Yazı tipini değiştirmek için metin öğesini seçin. Özellik Penceresinde, bilgisayarınızda yüklü yazı tiplerinin bir listesi görünür; Kullanmak istediğiniz yazı tipini seçmek için yazı tipi adına `sol tıklayın`. Görüntülenen metni (metnin içeriğini) değiştirmek için metin öğesini seçin ve Özellik Penceresindeki `[change]` bağlantısına (text = ‘Abc’ [change]) tıklayın.
+
+![Yazı Tipini ve Metni Değiştir](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/008%20Metni%20degis.png)
+
+## Resim
+Bu öğe, bir çizime bir bitmap referans görüntüsü yerleştirmek için kullanılabilir. Bu öğe, TrueType Metin öğelerine benzer şekilde, görüntüyü konumlandırmak, sınırlamak ve yönlendirmek için kullanılabilen dört kontrol noktası ile tanımlanır. Görüntü öğeleri, tipik olarak diğer objeleri çizmek veya izlemek için referans olarak kullanılır ve daha sonra kaldırılır. Bu nedenle, Görüntü öğeleri dışa aktarılamaz.
+
+## Öğeleri Böl ve Kırp
+Bazı durumlarda, üst üste binen/çakışan şekiller oluşturarak ve ardından fazla çizgileri kaldırarak/silerek çizim yapmak istenir. Örneğin, bu durumda bir daire ve bir dikdörtgen çizilir; iki kısa çizgi ve kısa yay daha sonra tek bir kapalı şekil oluşturmak için silinir.
+
+![Öğeleri Böl / Kırp](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/009%20b%C3%B6l%2C%20k%C4%B1rp.png)
+
+Çizgi fazlalıklarını kırpmak için, öğeleri kesiştiği yerden bölmek gerekir. SolveSpace çizgileri, daireleri, yayları ve Bezier eğrilerini birbiri ile bölebilir (yani metin, resim ,...vb öğeler bir çizgi, çember,...vb ile bölünemez). Bunu yapmak için, bölünecek iki öğeyi seçin ve ardından `Çizim → Kesişme Yerinde Eğrileri Böl` Menü yolunu seçin (Kısayol tuşu `I` {büyük harf ile Isparta’nın I’sı} ve i {küçük har ile İstanbul’un i’si}). Bu, her özgün öğeyi siler ve kesişen bir uç noktayı paylaşan iki yeni öğeyle değiştirir. Fazla çizgiler daha sonra her zamanki gibi silinebilir (ya da yapısı değiştirilerek referans olarak kullanılabilir).
+
+Orijinal öğeler silindiği için orijinal öğeler üzerindeki tüm sınırlamalar / kısıtlamalar da silinir. Bu, çizimin bölme işleminden sonra artık istendiği gibi (daha önce sınırlandırıldığı şekliyle) sınırlandırılamayacağı anlamına gelir (Yani yeniden sınırlandırılması gerekir). Bir öge, bölünmeden önce yapı öğesi olarak işaretlenirse, bölme işlemi sonucunda silinmez,  dolayısıyla kısıtlamalar devam eder.
