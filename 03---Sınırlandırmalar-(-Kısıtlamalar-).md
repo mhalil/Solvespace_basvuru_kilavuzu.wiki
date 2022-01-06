@@ -24,7 +24,7 @@ Yapılandırma ekranındaki diğer bir seçenek de "**edit newly added dimension
 
 ![Yeni Eklenen Boyutları Düzenle](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/12%20Eklenen%20boyutu%20duzenle.png)
 
-## Çözümlenememe (Çözüm Başarısızlığı) 
+## Cözümlenememe (Cözüm Basarisizligi) 
 Bazı durumlarda, çözücü başarısız olur. Bunun nedeni genellikle belirtilen kısıtlamaların tutarsız veya gereksiz olmasıdır. Örneğin, iç açıları 30, 50 ve 90 derece olan bir üçgen tutarsızdır - açıların toplamı 180 değildir, bu nedenle üçgen asla birleştirilemez. Bu bir hatadır.
 İç açıları 30, 50 ve 100 derece ile sınırlandırılmış bir üçgen de bir hatadır. Bu tutarsız değildir, çünkü açıların toplamı 180 derecedir; ama gereksiz, çünkü bu açılardan sadece ikisinin belirtilmesi gerekiyor.
 Çizim tutarsız veya (kısıtlamalar) fazlaysa, grafik penceresinin arka planı (normal siyah renk yerine) kırmızıya boyanır ve özellik penceresinde bir hata görüntülenir:
@@ -34,7 +34,7 @@ Bazı durumlarda, çözücü başarısız olur. Bunun nedeni genellikle belirtil
 SolveSpace kolaylık sağlamak adına, çizimi tekrar tutarlı hale getirmek için kaldırılabilecek bir kısıtlama listesi hesaplar. Bunların hangi kısıtlamalar olduğunu görmek için fareyi özellik penceresindeki bağlantıların üzerine getirin; kısıtlama, grafik penceresinde vurgulanmış olarak görünecektir. Bu listedeki bir veya daha fazla kısıtlamayı silerek kullanıcı, çizimi tekrar tutarlı hale getirebilir.
 Çözücü yakınsayamadığında farklı türde bir hata oluşur. Bu, çözücüde bir kusur olabilir veya imkansız geometri belirtildiği için oluşabilir (örneğin, kenar uzunlukları 3, 4 ve 10 olan bir üçgen; 3 + 4 = 7 < 10). Bu durumda, benzer bir hata mesajı görüntülenir, ancak bir şeyleri düzeltmek için kaldırılacak bir kısıtlama listesi yoktur. Sorun, kısıtlamaları kaldırarak veya düzenleyerek veya `Düzen → Geri Al`'ı seçerek çözülebilir.
 
-## Referans Ölçüler 
+## Referans Ölcüler 
 ( Menü Yolu: Sınırlandır → Ölçüyü Referans Yap / Yapma - Kısayol tuşu: E )
 Varsayılan olarak, ölçülendirme geometriyi yönlendirir. Bir çizgi parçası 20,00mm uzunluğa sahip olacak şekilde sınırlandırılmışsa, bu uzunluk doğru olana kadar çizgi parçası değiştirilir.
 Referans ölçülendirme bunun tersidir: Geometri ölçülendirmeyi yönlendirir. Bir çizgi parçasının uzunluğu üzerinde bir referans boyutu varsa, bu uzunluğu serbestçe değiştirmek yine de mümkündür ve boyut, bu uzunluk ne olursa olsun görüntülenir. Referans ölçümlendirme geometriyi kısıtlamaz.
