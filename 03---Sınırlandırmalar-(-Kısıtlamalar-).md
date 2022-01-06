@@ -89,3 +89,25 @@ Bu kısıtlama, iki doğru parçasının uzunlukları arasındaki oranı belirle
 ( Menü Yolu: `Sınırlandır → Uzunluk Farkı` - Kısayol tuşu: `J` )
 Bu kısıtlama, iki doğru parçasının uzunlukları arasındaki farkı belirler. Örneğin, A çizgisi ve B çizgisi 5 mm uzunluk farkına sahipse, A 50 mm uzunluğunda ve B 55 mm uzunluğunda veya 45 mm uzunluğundaysa kısıtlama karşılanır.
 Daha kısa olan öğenin kısıtlamasını düzenlerken, negatif bir fark girilebileceğini/yazılabileceğini unutmayın. Aynı zamanda değer, her zaman pozitif bir sayı (mutlak fark) olarak görüntülenir ve pozitif sayıların girilmesi/yazılması "yönü" değiştirmez.
+
+## Orta Noktada
+( Menü Yolu: `Sınırlandır → Orta Noktada` - Kısayol tuşu: `M` )
+Bu kısıtlama, bir noktayı bir çizginin orta noktasında sabitlemeye/yerleştirmeye zorlar.
+Orta nokta kısıtlaması ayrıca bir çizginin orta noktasını bir düzleme sabitlemeye/yerleştirmeye zorlayabilir; bu, bir nokta oluşturmaya, o noktayı çizginin orta noktasında sınırlamaya ve ardından bu orta noktayı düzlemde sabitlemeye şekilde sınırlamaya eşdeğerdir.
+
+## Simetrik
+( Menü Yolu: `Sınırlandır → Simetrik` - Kısayol tuşu: `Y` )
+Bu kısıtlama, iki noktayı bir düzlem etrafında simetrik olmaya zorlar. Kavramsal olarak bu, simetri düzlemine bir ayna yerleştirirsek ve A noktasının yansımasına bakarsak, o zaman B noktasının üzerinde duruyormuş gibi görüneceği anlamına gelir.
+Simetri düzlemi, bir çalışma düzlemi seçilerek açıkça belirtilebilir. Veya simetri düzlemi, bir çalışma düzleminde bir çizgi olarak belirtilebilir; simetri düzlemi bu çizgiden geçer ve çalışma düzlemine diktir. Veya simetri düzlemi atlanabilir; bu durumda, aktif çalışma düzleminin dikey eksenine veya yatay eksenine paralel olduğu sonucuna varılır. Noktaların başlangıçta çizildiği konfigürasyona hangisinin daha yakın olduğuna bağlı olarak yatay veya dikey eksen seçilir.
+
+## Dik
+( Menü Yolu: `Sınırlandır → Dik` - Kısayol tuşu: `[` )
+Bu kısıtlama, 90 (doksan) derecelik bir açı kısıtlamasına tam olarak eşdeğerdir. (Bu kısıtlama ile seçili çizgiler bir birine 90° olacak şekilde sınırlandırılır.)
+
+## Paralel / Teget 
+( Menü Yolu: `Sınırlandır → Paralel / Teğet` - Kısayol tuşu: `L` )
+Bu kısıtlama, iki vektörü paralel olmaya zorlar.
+2B'de (yani, bir çalışma düzlemi aktifken), sıfır derecelik açı kısıtlaması paralel kısıtlamaya eşdeğerdir. 3B'de öyle değil.
+Bir A birim vektörü ve bir teta açısı verildiğinde, genel olarak A ile bir teta açısı yapan sonsuz sayıda birim vektör vardır. (Örneğin, bize vektör (1, 0, 0) verilmişse, o zaman (0, 1) , 0), (0, 0, 1) ve diğer birçok birim vektörün tümü A ile doksan derecelik bir açı yapar.) Ancak bu, teta = 0 için doğru değildir; bu durumda, sadece iki tane vardır, A ve -A.
+Bu, normal bir 3B açı kısıtlamasının yalnızca bir serbestlik derecesini kısıtlarken, bir 3B paralel kısıtlamanın iki serbestlik derecesini kısıtladığı anlamına gelir.
+Bu kısıtlama aynı zamanda bir doğruyu bir eğriye teğet olmaya zorlayabilir veya iki eğriyi (örneğin bir daire ve bir kübik eğri) birbirine teğet olmaya zorlayabilir. Bunu yapmak için, iki eğrinin bir uç noktasını paylaşması gerekir; bu genellikle bir nokta-çakışma kısıtlaması ile elde edilir. Kısıtlama onları bu noktada da teğet olmaya zorlayacaktır.
