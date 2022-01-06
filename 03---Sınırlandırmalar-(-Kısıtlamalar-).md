@@ -111,3 +111,29 @@ Bu kısıtlama, iki vektörü paralel olmaya zorlar.
 Bir A birim vektörü ve bir teta açısı verildiğinde, genel olarak A ile bir teta açısı yapan sonsuz sayıda birim vektör vardır. (Örneğin, bize vektör (1, 0, 0) verilmişse, o zaman (0, 1) , 0), (0, 0, 1) ve diğer birçok birim vektörün tümü A ile doksan derecelik bir açı yapar.) Ancak bu, teta = 0 için doğru değildir; bu durumda, sadece iki tane vardır, A ve -A.
 Bu, normal bir 3B açı kısıtlamasının yalnızca bir serbestlik derecesini kısıtlarken, bir 3B paralel kısıtlamanın iki serbestlik derecesini kısıtladığı anlamına gelir.
 Bu kısıtlama aynı zamanda bir doğruyu bir eğriye teğet olmaya zorlayabilir veya iki eğriyi (örneğin bir daire ve bir kübik eğri) birbirine teğet olmaya zorlayabilir. Bunu yapmak için, iki eğrinin bir uç noktasını paylaşması gerekir; bu genellikle bir nokta-çakışma kısıtlaması ile elde edilir. Kısıtlama onları bu noktada da teğet olmaya zorlayacaktır.
+
+## Ayni Yon
+( Menü Yolu: `Sınırlandır → Aynı Yön` - Kısayol tuşu: `X` )
+Bu kısıtlama, iki normali (normal doğrultuyu) aynı yönelime sahip olmaya zorlar.
+Normalin bir yönü vardır; bu yönde bir ok olarak çizilir. O okun yönü iki açıyla belirtilebilir. Normal, bu iki açıyı ve bu okla ilgili bükülmeye karşılık gelen bir ek açıyı belirtir.
+(Teknik olarak normal, bir koordinat sisteminden diğerine dönüş matrisini temsil eder. Dahili olarak bir birim kuaterniyon (dörtlü grup) olarak temsil edilir.)
+Örneğin, aşağıdaki resim, normalleri paralel olacak şekilde sınırlandırılmış iki çalışma düzlemini göstermektedir:
+
+![Normal Yönleri](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/15%20Normaller.png)
+
+Normaller paralel olduğundan, düzlemler paraleldir. Ancak bir düzlem diğerine göre eğilmiştir/açılıdır, bu nedenle düzlemler aynı değildir. Soldaki çizgi en soldaki düzlemde yatay olacak şekilde sınırlandırılır ve sağdaki çizgi en sağdaki ile yatay olacak şekilde kısıtlanır. Çalışma düzlemlerinin normalleri paralel olmasına rağmen bu çizgiler paralel değildir.
+"**Aynı Yön**" kısıtlamasını "**Paralel**" kısıtlamasıyla değiştirirsek, iki çalışma düzlemi aynı olur ve iki yatay çizgi paralel hale gelir.
+Bu sınırlama, bir montaj işlemi oluştururken yararlı bir kısıtlamadır; tek bir "aynı yön" kısıtlaması, bağlantılı bir parçanın dönme serbestlik derecelerinin üçünü de sabitleyecektir.
+
+## Suruklendigi Yerde Montaji Kilitle
+( Menü Yolu: `Sınırlandır → Sürüklendiği Yerde Montajı Kilitle` - Kısayol tuşu: `]` )
+Çözücünün, konumunu değiştirmeyeceği şekilde bir noktayı sınırlayın. Bu, noktanın, üzerinde olduğu (bağlı, sahibi olan) öğeyi veya noktanın kendisini sürükleyerek doğrudan konumun değiştirilmesini engellemez. Çözücüye, noktayı tamamen sınırlandırılmış olarak düşünmesi talimatını verir. Bu, kenarları eşit ve bir noktası kilitli olan bir eşkenar üçgen çizerek kolayca gösterilebilir. Bu kilitli noktanın karşısındaki tarafı sürüklemek konumunu değiştirmez, bunun yerine üçgeni yeniden boyutlandırır.
+
+## Yorum
+(Menü Yolu: `Sınırlandır → Yorum` - Kısayol tuşu: `;` [noktalı virgül] )
+Yorum, çizimde görünen tek satırlık bir metindir. Bir yorum oluşturmak için, `Sınırlandır → Yorum`'u seçin ve ardından yeni yorumun orta noktasının konumunu belirtmek için `farenin sol tuşu`na tıklayın. Yorumu taşımak için fare ile sürükleyin. Metni değiştirmek için çift tıklayın.
+Yorumun, geometri üzerinde hiçbir etkisi yoktur; sadece insanlar tarafından okunabilen bir nottur. Varsayılan olarak yorum, kısıtlamalarla aynı renkte gösterilir; ancak çizgi genişliğini ve rengini, metin yüksekliğini, metin kaynağını (sol, sağ, üst, alt, orta) ve metin açısını belirlediğimiz özel bir çizgi biçimi oluşturulup bu yeni biçimi yorum/açıklama biçimi olarak atayabiliriz.
+Bir çalışma düzleminde bir yorum oluşturulursa, metin o çalışma düzleminin yüzeyi içinde çizilecektir/konumlanacaktır. Aksi takdirde (örneğin; `Yeni Grup  → 3d’de Çizim Yap` menü yolu seçildikten sonra çizim uzayına bir yorum eklenirse), metin her zaman ekran düzleminde öne bakacak şekilde çizilir, (yani görüntüyü / modeli  döndürsek/çevirsek bile yorum metni düz, ve okunaklı görünür).
+Varsayılan olarak yorumlar, grupları etkin/aktif olmadığında, diğer tüm kısıtlamalarda olduğu gibi gizlenir. Bir yorum özel bir biçime atanmışsa, bu yorum, biçim (ve grup ve genel olarak kısıtlamalar) gösterildiği sürece, grubu etkin olmadığında bile gösterilecektir.
+
+![Yeni Yorum Biçimi](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/16%20Yeni%20Yorum%20Bicimi.png)
