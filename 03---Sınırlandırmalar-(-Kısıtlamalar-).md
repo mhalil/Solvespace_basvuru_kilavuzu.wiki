@@ -34,7 +34,7 @@ Bazı durumlarda, çözücü başarısız olur. Bunun nedeni genellikle belirtil
 SolveSpace kolaylık sağlamak adına, çizimi tekrar tutarlı hale getirmek için kaldırılabilecek bir kısıtlama listesi hesaplar. Bunların hangi kısıtlamalar olduğunu görmek için fareyi özellik penceresindeki bağlantıların üzerine getirin; kısıtlama, grafik penceresinde vurgulanmış olarak görünecektir. Bu listedeki bir veya daha fazla kısıtlamayı silerek kullanıcı, çizimi tekrar tutarlı hale getirebilir.
 Çözücü yakınsayamadığında farklı türde bir hata oluşur. Bu, çözücüde bir kusur olabilir veya imkansız geometri belirtildiği için oluşabilir (örneğin, kenar uzunlukları 3, 4 ve 10 olan bir üçgen; 3 + 4 = 7 < 10). Bu durumda, benzer bir hata mesajı görüntülenir, ancak bir şeyleri düzeltmek için kaldırılacak bir kısıtlama listesi yoktur. Sorun, kısıtlamaları kaldırarak veya düzenleyerek veya `Düzen → Geri Al`'ı seçerek çözülebilir.
 
-## Referans Ölcüler 
+## Referans Olculer
 ( Menü Yolu: Sınırlandır → Ölçüyü Referans Yap / Yapma - Kısayol tuşu: E )
 Varsayılan olarak, ölçülendirme geometriyi yönlendirir. Bir çizgi parçası 20,00mm uzunluğa sahip olacak şekilde sınırlandırılmışsa, bu uzunluk doğru olana kadar çizgi parçası değiştirilir.
 Referans ölçülendirme bunun tersidir: Geometri ölçülendirmeyi yönlendirir. Bir çizgi parçasının uzunluğu üzerinde bir referans boyutu varsa, bu uzunluğu serbestçe değiştirmek yine de mümkündür ve boyut, bu uzunluk ne olursa olsun görüntülenir. Referans ölçümlendirme geometriyi kısıtlamaz.
