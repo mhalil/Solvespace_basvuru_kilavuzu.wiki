@@ -14,7 +14,7 @@ Bu durumda, öngörülen mesafe 3B mesafeye eşdeğerdir. Çizgi parçası çal�
 Yine de, öngörülen kısıtlamaları daha karmaşık şekillerde kullanmak mümkündür. Örneğin, kullanıcı çalışma düzlemi A'da bir çizgi parçası oluşturabilir ve projeksiyonunu çalışma düzlemi B'ye sınırlayabilir.
 Kısıtlamalar eskiz üzerinde mor renkle oluşturulmuştur. Bir kısıtlamanın kendisiyle ilişkili bir etiketi varsa (örneğin mesafe veya açı), bu etiket fare ile sürüklenerek yeniden konumlandırılabilir. Boyutu değiştirmek için, etikete çift tıklayın; ekranda yeni değerin girilebileceği bir metin kutusu belirecektir. Değişikliği uygulamak için `Enter`'a, iptal etmek için `ESC`'ye basın.
 
-## Otomatik Kısıtlamalar
+## Otomatik Kisitlamalar
 Yapılandırma ekranında "**enable automatic line constraints** (otomatik çizgi kısıtlamalarını etkinleştir)" etiketli bir seçenek vardır. Bu seçenek işaretliyse ve çizilen  çizgi neredeyse yataysa, çizginin ortasında yatay ve dikey bir kısıtlama (H harfi) belirecek ve çizginin ikinci noktasının yerine tıklandığında kısıtlama  uygulanacaktır. Benzer şekilde, neredeyse dikey bir çizgi çizildiğinde, otomatik olarak bir "V" kısıtlaması görünecektir. Doğru, yatay veya dikeye yeterince yakın değilse, herhangi bir kısıtlama eklenmez. Çizim yaparken `CTRL` tuşunu basılı tutmak da bu özelliği devre dışı bırakacaktır.
 
 ![Otomatik Çizgi Kısıtlaması](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/11%20Otomatik%20sinirla.png)
@@ -24,7 +24,7 @@ Yapılandırma ekranındaki diğer bir seçenek de "**edit newly added dimension
 
 ![Yeni Eklenen Boyutları Düzenle](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/12%20Eklenen%20boyutu%20duzenle.png)
 
-## Cözümlenememe (Cözüm Basarisizligi) 
+## Cozumlenememe (Cozum Basarisizligi) 
 Bazı durumlarda, çözücü başarısız olur. Bunun nedeni genellikle belirtilen kısıtlamaların tutarsız veya gereksiz olmasıdır. Örneğin, iç açıları 30, 50 ve 90 derece olan bir üçgen tutarsızdır - açıların toplamı 180 değildir, bu nedenle üçgen asla birleştirilemez. Bu bir hatadır.
 İç açıları 30, 50 ve 100 derece ile sınırlandırılmış bir üçgen de bir hatadır. Bu tutarsız değildir, çünkü açıların toplamı 180 derecedir; ama gereksiz, çünkü bu açılardan sadece ikisinin belirtilmesi gerekiyor.
 Çizim tutarsız veya (kısıtlamalar) fazlaysa, grafik penceresinin arka planı (normal siyah renk yerine) kırmızıya boyanır ve özellik penceresinde bir hata görüntülenir:
@@ -49,7 +49,7 @@ Genel olarak, öğelerin seçilme sırası önemli değildir. Örneğin, kullan�
 Bu kısıtlama, bir yayın veya dairenin çapını ya da bir doğru parçasının uzunluğunu veyahut bir nokta ile başka bir öğe arasındaki mesafeyi belirler.
 Bir nokta ile bir düzlem veya bir nokta ile bir düzlem yüzeyi ya da bir çalışma düzleminde bir nokta ile bir çizgi arasındaki mesafe kısıtlanırken, mesafe işaretlenir. Mesafe, noktanın düzlemin üstünde veya altında olmasına bağlı olarak pozitif veya negatif olabilir. Mesafe çizimde her zaman pozitif olarak gösterilir; diğer tarafa çevirmek için negatif bir değer girin.
 
-## ACI
+## Aci
 ( Menü Yolu: `Sınırlandır → Açı` - Kısayol tuşu: `N` )
 Bu kısıtlama, iki vektör arasındaki açıyı belirler. Vektör, yönü olan herhangi bir şeydir; SolveSpace'de çizgi parçaları ve normaller vektörlerdir. (Yani kısıtlama, iki doğru parçasına ya da bir doğru parçasına ve bir normale veyahut iki normale uygulanabilir.) Açı kısıtlaması hem projeksiyonlu (İzdüşümlü) hem de 3B uzayında mevcuttur.
 Açı daima 0 ile 180 derece arasında olmalıdır. Daha büyük veya daha küçük açılar girilebilir, ancak bunlar 180 derecelik modüle alınacaktır. Ölçülendirmede açı işareti (°) gösterilmez.
@@ -80,7 +80,7 @@ Bu kısıtlama, iki uzunluğu, açıyı veya yarıçapı eşit olmaya zorlar.
 Eşit açı kısıtlaması, girdi olarak dört vektör gerektirir: iki eşit açı, her bir girdi çifti arasındaki açıdır. Örneğin, A, B, C ve D doğru parçalarını seçin. Kısıtlama, A ve B doğruları arasındaki açıyı, C ve D doğruları arasındaki açıya eşit olmaya zorlar. Yanlış tamamlayıcı açı seçilirse, açı kısıtlaması için olduğu gibi, `Sınırlandır → Diğer Bütünler Açı`'yı seçin. 
 Bir çizgi öğesi ve dairenin bir yayı seçilirse, çizginin uzunluğu yayın uzunluğuna (yarıçapına değil) eşit olmaya zorlanır.
 
-## Uzunluk Oranıi
+## Uzunluk Orani
 ( Menü Yolu: `Sınırlandır → Uzunluk Oranı` - Kısayol tuşu: `Z` )
 Bu kısıtlama, iki doğru parçasının uzunlukları arasındaki oranı belirler. Örneğin, A çizgisi ve B çizgisi 2:1 uzunluk oranına sahipse, A 50 mm uzunluğunda ve B 25 mm uzunluğundaysa kısıtlama karşılanır.
 Çizgilerin seçilme sırası önemlidir; A çizgisi B çizgisinden önce seçilirse, oran A'nın uzunluğu: B'nin uzunluğudur.
