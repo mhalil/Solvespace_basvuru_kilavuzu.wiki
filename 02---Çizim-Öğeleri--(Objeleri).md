@@ -88,7 +88,7 @@ Metnin Yazı tipini değiştirmek için metin öğesini seçin. Özellik Pencere
 ## Resim
 Bu öğe, bir çizime bir bitmap referans görüntüsü yerleştirmek için kullanılabilir. Bu öğe, TrueType Metin öğelerine benzer şekilde, görüntüyü konumlandırmak, sınırlamak ve yönlendirmek için kullanılabilen dört kontrol noktası ile tanımlanır. Görüntü öğeleri, tipik olarak diğer objeleri çizmek veya izlemek için referans olarak kullanılır ve daha sonra kaldırılır. Bu nedenle, Görüntü öğeleri dışa aktarılamaz.
 
-## Öğeleri Böl ve Kırp
+## Ögeleri Bol ve Kirp
 Bazı durumlarda, üst üste binen/çakışan şekiller oluşturarak ve ardından fazla çizgileri kaldırarak/silerek çizim yapmak istenir. Örneğin, bu durumda bir daire ve bir dikdörtgen çizilir; iki kısa çizgi ve kısa yay daha sonra tek bir kapalı şekil oluşturmak için silinir.
 
 ![Öğeleri Böl / Kırp](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/009%20b%C3%B6l%2C%20k%C4%B1rp.png)
