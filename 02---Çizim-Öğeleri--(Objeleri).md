@@ -14,7 +14,7 @@ Referans noktası oluşturulduğunda bir çalışma düzlemi etkinse, o referans
 
 Referans noktaları tipik olarak yapı geometrisi olarak kullanılır. Kullanıcı, çizgi bölümlerinin veya diğer öğelerin boyutlandırılmasını basitleştirmek için referans noktalarını yerleştirebilir.
 
-## Çalışma Düzlemi
+## Calisma Duzlemi
 Bu varlık bir nokta ve bir normal ile belirtilir. Nokta orijinini, normal ise oryantasyonunu (yönülimi) tanımlar. 
 Bir çalışma düzlemi, 2d'de (2 boyutta) bir taslak çizmeyi mümkün kılar. Bir çalışma düzlemi etkinse, çizilen tüm öğeler o çalışma düzleminde bulunmalıdır.
 
