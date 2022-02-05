@@ -166,13 +166,3 @@ Bir stili değiştirmek için stiller listesindeki bağlantısını tıklayın. 
 Öğeler (çizgiler, çemberler veya yaylar gibi) bir çizgi stiline atanabilir. Bunu yapmanın bir yolu, Özellik penceresinde istenen çizgi stilinin ekranına girmek ve ardından istenen objeleri seçmektir. Ardından metin penceresindeki "`assign to style  ...` (_... stilini ata_)" bağlantısını tıklayın. Bunu yapmanın başka bir yolu, varlığa sağ tıklayıp bağlam menüsünü kullanarak stile atamaktır.
 
 ![Yeni Çizgi Biçimini Uygula](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/37%20Cizgi%20Bicimi%20Ata.png)
-
-![Çizgi Biçiminin Uygulanmış Hali](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/38%20Cizgi%20Bicimi%20Atanmis.png)
-
-Yorumlara da (`Sınırlandır → Yorum`) biçim (stil) atanabilir. Stil, metin yüksekliğini, metnin derece cinsinden dönüş açısını ve metnin hangi noktadan (üst, alt, sol, sağ, orta) hizalanacağını belirtmek için kullanılabilir. Izgarası Yakalama (`Görünüm → Izgarayı Göster`, `Düzenle → Seçimi Izgaraya Tuttur`) genellikle kozmetik metin oluştururken kullanışlıdır.
-
-Kullanıcı tarafından oluşturulan stiller, geometriyle birlikte .slvs dosyasına kaydedilir. Kullanıcı tarafından oluşturulan stiller içeren bir parça bağlanırsa, stiller içe aktarılmaz; ancak bağlantılı varlıklar için stil tanımlayıcıları korunur. Bu, kullanıcının bağlanan (yani, "montajlanan") dosyadaki çizgi stillerini belirleyebileceği anlamına gelir.
-
-Bir biçim/stil gizlenmişse, o stildeki tüm nesneler, grupları gösterilse bile gizlenecektir. Bir stil dışa aktarılabilir olarak işaretlenmemişse, o stildeki nesneler ekranda görünür, ancak dışa aktarılan bir dosyada görünmez. Bu davranış, yapı hatlarının davranışına benzer.
-
-![Çizgi biçimini ekrandan göster/gizle](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/39%20Cizgi%20Bicimini%20Gizle.png)
