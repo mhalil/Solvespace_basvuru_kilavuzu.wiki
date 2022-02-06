@@ -15,19 +15,7 @@ Bir stili değiştirmek için stiller listesindeki bağlantısını tıklayın. 
 
 ![Yeni Çizgi Biçimini Uygula](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/37%20Cizgi%20Bicimi%20Ata.png)
 
-![Çizgi Biçimleri](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/35%20Cizgi%20Bicimi.png)
-
-Çizimi güzelleştirmek (Kozmetik) veya başka amaçlar için özel biçimler oluşturmak da mümkündür. (Örneğin, lazer kesiciler, kesilecek gücü ve beslemeyi belirtmek için genellikle bir çizginin rengini kullanır.) Özel bir biçim oluşturmak için stil ekranında "`create a new custom style` (_yeni bir özel stil oluştur_)"ui seçin. Yeni stil, `s-100-new-custom-style` (_s-100-yeni -özel-biçim_) varsayılan adı ile stiller listesinin altında görünecektir.
-
-![Yeni Özel Çizgi Biçimi/Stili](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/36%20Yeni%20Cizgi%20Bicimi.png)
-
-Bir stili değiştirmek için stiller listesindeki bağlantısını tıklayın. Renk, her bileşenin 0 ile 1 arasında olduğu kırmızı, yeşil, mavi seçenekleri olarak belirtilir. Çizgi genişliği piksel, inç veya milimetre olarak belirtilebilir. Çizgi genişliği piksel cinsinden belirtilirse, dışa aktarılan bir dosyadaki çizgi genişliği ekrandaki yakınlaştırma düzeyine bağlı olacaktır. Kullanıcı görüntüyü uzaklaştırırsa (böylece model ekranda daha küçük görünür), geometri küçülür, ancak piksel cinsinden ölçülen çizgiler aynı boyutta kalır; bu, dışa aktarılan dosyadaki modele kıyasla çizgilerin daha kalın görüneceği anlamına gelir.
-
-Öğeler (çizgiler, çemberler veya yaylar gibi) bir çizgi stiline atanabilir. Bunu yapmanın bir yolu, Özellik penceresinde istenen çizgi stilinin ekranına girmek ve ardından istenen objeleri seçmektir. Ardından metin penceresindeki "`assign to style  ...` (_... stilini ata_)" bağlantısını tıklayın. Bunu yapmanın başka bir yolu, varlığa sağ tıklayıp bağlam menüsünü kullanarak stile atamaktır.
-
-![Yeni Çizgi Biçimini Uygula](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/37%20Cizgi%20Bicimi%20Ata.png)
-
-![Çizgi Biçiminin Uygulanmış Hali](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/38%20Cizgi%20Bicimi%20Atanmis.png)
+[Çizgi Biçiminin Uygulanmış Hali](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/38%20Cizgi%20Bicimi%20Atanmis.png)
 
 Yorumlara da (`Sınırlandır → Yorum`) biçim (stil) atanabilir. Stil, metin yüksekliğini, metnin derece cinsinden dönüş açısını ve metnin hangi noktadan (üst, alt, sol, sağ, orta) hizalanacağını belirtmek için kullanılabilir. Izgarası Yakalama (`Görünüm → Izgarayı Göster`, `Düzenle → Seçimi Izgaraya Tuttur`) genellikle kozmetik metin oluştururken kullanışlıdır.
 
