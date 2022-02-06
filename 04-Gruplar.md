@@ -60,53 +60,54 @@ Bazı durumlarda, bu iki olasılık (adım ekstrüzyonla & ekstrüzyonu adımla)
 
 ## Dairesel Kopya
 Bu grup, aktif gruptaki geometriyi alır ve bir daire boyunca defalarca kopyalar.
-Grubu oluşturmadan önce, kullanıcı dönme eksenini seçmelidir. Bunu yapmanın bir yolu, bir nokta ve bir doğru parçası veya bir normal seçmektir; dönme ekseni noktadan geçer ve doğru parçasına paralel veya normaldir.
+
+Grubu oluşturmadan önce, kullanıcı dönme eksenini seçmelidir. Bunu yapmanın bir yolu, bir nokta ve bir doğru parçası veya bir normal (normal doğrusu) seçmektir; dönme ekseni noktadan geçer ve doğru parçasına paralel veya normaldir.
 
 Bir çalışma düzlemi aktifse, sadece bir noktayı seçmek de mümkündür; bu durumda, dönme ekseni o noktadan geçer ve çalışma düzlemine diktir. Bu, dönüşün çalışma düzlemi düzlemi içinde kaldığı anlamına gelir.
 
-![Aktif Çalışma Düzleminde Dairesel Olarak Çoğalt / Kopyala](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/23%20Aktif%20Calisma%20Duzleminde%20Adimla%20Dondur.png)
+![Aktif Çalışma Düzleminde Dairesel Olarak Çoğalt / Kopyala](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/23%20Aktif%20Calisma%20Duzleminde%20Dairesel%20Kopya.png)
 
-Bir çalışma düzlemi aktifse, sadece bir noktayı seçmek de mümkündür; bu durumda, dönme ekseni o noktadan geçer ve çalışma düzlemine diktir. Bu, dönüşün çalışma düzlemi düzlemi içinde kaldığı anlamına gelir.
+Bir çalışma düzlemi aktifse, sadece bir noktayı seçmek de mümkündür; bu durumda, dönme ekseni o noktadan geçer ve çalışma düzlemine diktir. Bu, dönüşün çalışma düzlemi içinde kaldığı anlamına gelir.
 
-Adım ve tekrar seçenekleri (tek taraflı / iki taraf, orijinal ile / kopya #1 ile), adım öteleme gruplarıyla aynıdır.
+Adım ve tekrar seçenekleri (tek taraflı / çift taraf, orijinal ile / kopya #1 ile), doğrusal kopyalama gruplarıyla aynıdır.
 
-Kopya sayısı, `adım öteleme` ile aynı şekilde belirtilir. Döndürülmüş geometri henüz sınırlandırılmamışsa, kopyalar bir daire etrafında eşit aralıklarla yerleştirilecektir; örneğin 5 kopya istenirse boşluk 360 / 5 = 72 derece olur.
+Kopya sayısı, **Doğrusal Kopya** ile aynı şekilde belirtilir. Döndürülmüş geometri henüz sınırlandırılmamışsa, kopyalar bir daire etrafında eşit aralıklarla yerleştirilecektir; örneğin 5 kopya istenirse kopyalar arasındaki açı değeri (boşluk) 360 / 5 = 72 derece olur.
 
-Kopyaları tam bir daireden daha az (veya daha fazla) boyunca yerleştirmek için, fare ile kopyalardan birinin üzerindeki bir noktayı sürükleyin; adım dönüş açısı değiştirildiği için geri kalan her şey takip edecektir. Kısıtlamalar (örneğin bir açı kısıtlaması veya bir konum üzerinde nokta kısıtlaması) dönüş açısını tam olarak belirtmek için kullanılabilir.
+Kopyaları tam bir daireden daha az (veya daha fazla) değer boyunca yerleştirmek için, fare ile kopyalardan birinin üzerindeki bir noktayı sürükleyin;  dönüş açısı adımı değiştirildiği için geri kalan her şey bunu takip edecektir. Kısıtlamalar (örneğin bir açı kısıtlaması veya bir konum üzerinde nokta kısıtlaması) dönüş açısını tam olarak belirtmek için kullanılabilir.
 
-![Dairesel olarak çoğalt ve kısıtla](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/24%20Adimla%20Dondur%20Kisitla.png)
+![Dairesel olarak kopyala ve kısıtla](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/24%20Dairesel%20Kopya.png)
 
-![Dairesel olarak çoğalt ve Çıkart](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/25%20Adimla%20Dondur%20Cikart.png)
+![Dairesel olarak kopyala ve Çıkart](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/25%20Dairesel%20Kopya%20Cikart.png)
 
-## Katila, Uzat (Ekstrude et)
-Bu grup düz bir bölüm alır ve onu bir katı oluşturmak için ekstrüde eder, (düzlemi, normali yönünde uzatarak katılar). Düz kısım, extrude grubu oluşturulduğunda grubun aktif olan kısmından alınır. (Bu genellikle çalışma düzleminde bir çizimdir veya 3B'de bir çizimdir, ancak bir adım ve tekrar da olabilir.)
+## Uzatarak Katila (Ekstrude)
+Bu grup düz bir bölüm alır ve onu bir katı oluşturmak için ekstrüde eder, (düzlemi, normali yönünde uzatarak katılar). Düz kısım, Uzatarak Katıla grubu oluşturulduğunda grubun aktif olan kısmından alınır. (Bu genellikle çalışma düzleminde bir çizimdir veya 3B'de bir çizimdir, ancak bir adım ve tekrar da olabilir.)
 
 Eskiz (Çizim) tek taraflı veya çift taraflı (simetrik) ekstrüde edilebilir. Çizim tek taraflı ekstrüde edilirse, oluşan yeni katı parça, orijinal çizimin tamamen üst veya  alt kısmında oluşur. Ekstrüzyon yönünü ve ayrıca ekstrüzyon derinliğini belirlemek için yeni yüzeyde bir noktayı sürükleyin. Ekstrüzyon derinliği yaklaşık olarak doğru göründüğünde, kısıtlamalar kullanılarak tam olarak belirlenebilir. Örneğin, kullanıcı yeni ekstrüde edilmiş kenarlardan birinin uzunluğunu sınırlayabilir.
 
 Çizim çift taraflı (simetrik) ekstrüde edilirse, orijinal çizim, yeni katının tam orta noktasında yer alır. Bu, katının orijinal çizim düzlemine göre simetrik olduğu anlamına gelir. Parça simetriye sahip olduğunda sonraki boyutlandırma genellikle daha basit hale gelir, bu nedenle mümkün olduğunda çift taraflı ekstrüzyon yapmak yararlıdır.
 
-Katılama (Ekstrüde) Grubu oluşturulduğunda, bir çalışma düzlemi etkin olmalıdır ve ekstrüzyon yolu otomatik olarak o çalışma düzlemine normal (yönde) olacak şekilde sınırlandırılır. Bu örneğin, bir dikdörtgenin, bir dikdörtgen prizma oluşturacak şekilde ekstrüde edildiği anlamına gelir. Ekstrüzyon bir serbestlik derecesine sahiptir, bu nedenle tek bir mesafe kısıtlaması onu tamamen sınırlayacaktır. (Eğer `Yeni Grup → 3d’de Çizim Yap` (kısayol tuşu: `Shift+3`) seçeneği kullanılarak 3B uzayında, yani ekrana bakış açımız  düzleminde bir eskiz çizer, çizim yaparsak) Ekstrüzyon oluşturmadan önce diğer çalışma düzlemi seçilerek (`Çizim → Çalışma Düzleminde`), çizimin, çizildiği çalışma düzleminden farklı bir çalışma düzlemine dik ekstrüzyon oluşturmak mümkündür. Bu, eğri ekstrüzyonlar oluşturmak için kullanılabilir.
+Uzatarak Katılama (Ekstrüde) Grubu oluşturulduğunda, bir çalışma düzlemi etkin olmalıdır ve ekstrüzyon yolu otomatik olarak o çalışma düzlemine normal (yönde) olacak şekilde sınırlandırılır. Bu örneğin, bir dikdörtgenin, bir dikdörtgen prizma oluşturacak şekilde ekstrüde edildiği anlamına gelir. Ekstrüzyon bir serbestlik derecesine sahiptir, bu nedenle tek bir mesafe kısıtlaması onu tamamen sınırlayacaktır. (Eğer `Yeni Grup → 3d’de Çizim Yap` (kısayol tuşu: `Shift+3`) seçeneği kullanılarak 3B uzayında, yani ekrana bakış açımız  düzleminde bir eskiz çizer, çizim yaparsak) Ekstrüzyon oluşturmadan önce diğer çalışma düzlemi seçilerek (`Çizim → Çalışma Düzleminde`), çizimin, çizildiği çalışma düzleminden farklı bir çalışma düzlemine dik ekstrüzyon oluşturmak mümkündür. Bu, eğri ekstrüzyonlar oluşturmak için kullanılabilir.
 
 Varsayılan olarak, yeni bir ekstrüzyon grubunda hiçbir çalışma düzlemi etkin değildir. Bu, kısıtlamaların 3 boyutlu olarak uygulanacağı anlamına gelir; örneğin, bir uzunluk kısıtlaması, bir düzleme yansıtılan uzunluk üzerinde değil, gerçek uzunluk üzerinde bir kısıtlamadır. Bu genellikle istenen davranıştır, ancak bir çalışma düzlemini olağan şekilde etkinleştirmek mümkündür (onu seçip ardından `Çizim → Çalışma Düzleminde`'yi seçerek).
 
 ![3d'de Eskiz Çiz](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/26%203d'de%20eskiz.png)
 
-![Eskizi, XZ Düzleminde Katıla](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/27%20XZ%20Duzleminde%20Katila.png)
+![Eskizi, XZ Düzleminde Uzatarak Katıla](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/27%20XZ%20Duzleminde%20Uzatarak%20Katila.png)
 
-![Eskizi, YZ Düzleminde Katıla](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/28%20YZ%20Duzleminde%20Katila.png)
+![Eskizi, YZ Düzleminde Uzatarak Katıla](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/28%20YZ%20Duzleminde%20Uzatarak%20Katila.png)
 
-## Cark
-Bu grup, düz bir çizimi (düzleme çizilmiş 2 boyutlu kapalı kontura sahip bir eskizi) alır ve bunu belirli bir eksen etrafında süpürerek bir katıya dönüştürür. Çark grubu oluşturulduğunda aktif olan gruptan kesit alınır , yani aktif grupta çizilen eskiz çarkın kesit yapısıdır. 
-
-Çark grubu oluşturmak için bir çizgiyi seçip `Yeni Grup → Çark`'ı seçin (kısayol tuşu: `Shift+L`). Seçilen doğru parçası, dönüş eksenini belirtir. Çark grubu oluşturmanın bir başka yöntemi ise bir nokta ve bir çizgi parçası ya da normal doğrultusu seçmek, sonrasında `Shift+L` kısayolunu kullanmaktır.
+## Tam Dondurerek Katila
+Bu grup, düz bir çizimi (düzleme çizilmiş 2 boyutlu kapalı kontura sahip bir eskizi) alır ve bunu belirli bir eksen etrafında süpürerek / döndürerek bir katıya dönüştürür. Tam Döndürerek Katılama grubu oluşturulduğunda aktif olan gruptan kesit alınır , yani aktif grupta çizilen eskiz, Tam Döndürerek Katılama kesit yapısıdır. 
+	
+Tam Döndürerek Katılama grubu oluşturmak için bir çizgiyi seçip `Yeni Grup → Tam döndürerek katıla`'ı seçin (kısayol tuşu: `Shift+L`). Seçilen doğru parçası, dönüş eksenini belirtir. Çark grubu oluşturmanın bir başka yöntemi ise bir nokta ve bir çizgi parçası ya da normal doğrultusu seçmek, sonrasında `Shift+L` kısayolunu kullanmaktır.
 
 Kesit, eğri boyunca süpürüldüğü için kendi kendisiyle kesişmemelidir. Kesit dönme eksenini keserse, kendisini keseceği için  işlem başarısız olur.
 
-![Çark komutu uygulanacak eskiz (kesit)](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/29%20Cark%20Kesiti.png)
+![Tam Döndürerek Katıla komutu uygulanacak eskiz (kesit)](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/29%20Kesit.png)
 
-![Çark komutu sonrası oluşan Katı Model](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/30%20Cark.png)
+![Tam Döndürerek Katıla komutu sonrası oluşan Katı Model](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/30%20Tam%20Dondurerek%20Katila.png)
 
-## Dondur/Cevir
+## Kismi Dondurerek Katila
 Bu grup düz bir çizim alır ve bunu belirli bir eksen etrafında süpürerek bir katı dönüş oluşturur. Bu grup ile Çark grubu arasındaki fark, Döndür komutunun eskizi (çizimi) tam 360 derece süpürmemesidir. Ortaya çıkan katı model, belirli bir açıyla sürüklenebilir veya sınırlandırılabilir. 360 derecenin ötesine sürüklenirse, bu, Çark grubuyla tamamen aynı katıyı oluşturacaktır.
 
 Çark komutu anlatılırken çizilen eskize, döndür komutu uygulanıp kesit belirli bir açıya kadar sürüklenirse oluşan örnek görüntüyü aşağıda görebilirsiniz.
