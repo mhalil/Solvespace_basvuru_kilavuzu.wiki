@@ -14,7 +14,7 @@ Bir stili değiştirmek için stiller listesindeki bağlantısını tıklayın. 
 
 ![Yeni Çizgi Biçimini Uygula](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/37%20Cizgi%20Bicimi%20Ata.png)
 
-[Çizgi Biçiminin Uygulanmış Hali](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/38%20Cizgi%20Bicimi%20Atanmis.png)
+![Çizgi Biçiminin Uygulanmış Hali](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/38%20Cizgi%20Bicimi%20Atanmis.png)
 
 Yorumlara da (`Kısıtla → Yorum`) biçim (stil) atanabilir. Stil, metin yüksekliğini, metnin derece cinsinden dönüş açısını ve metnin hangi noktadan (üst, alt, sol, sağ, orta) hizalanacağını belirtmek için kullanılabilir. Izgarası Yakalama (`Görünüm → Yakalama Izgarasını Göster`, `Düzen → Seçimi Izgaraya Tuttur`) genellikle kozmetik metin oluştururken kullanışlıdır.
 
