@@ -17,7 +17,7 @@ Bir stili değiştirmek için stiller listesindeki bağlantısını tıklayın. 
 
 [Çizgi Biçiminin Uygulanmış Hali](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/38%20Cizgi%20Bicimi%20Atanmis.png)
 
-Yorumlara da (`Sınırlandır → Yorum`) biçim (stil) atanabilir. Stil, metin yüksekliğini, metnin derece cinsinden dönüş açısını ve metnin hangi noktadan (üst, alt, sol, sağ, orta) hizalanacağını belirtmek için kullanılabilir. Izgarası Yakalama (`Görünüm → Izgarayı Göster`, `Düzenle → Seçimi Izgaraya Tuttur`) genellikle kozmetik metin oluştururken kullanışlıdır.
+Yorumlara da (`Kısıtla → Yorum`) biçim (stil) atanabilir. Stil, metin yüksekliğini, metnin derece cinsinden dönüş açısını ve metnin hangi noktadan (üst, alt, sol, sağ, orta) hizalanacağını belirtmek için kullanılabilir. Izgarası Yakalama (`Görünüm → Yakalama Izgarasını Göster`, `Düzen → Seçimi Izgaraya Tuttur`) genellikle kozmetik metin oluştururken kullanışlıdır.
 
 Kullanıcı tarafından oluşturulan stiller, geometriyle birlikte .slvs dosyasına kaydedilir. Kullanıcı tarafından oluşturulan stiller içeren bir parça bağlanırsa, stiller içe aktarılmaz; ancak bağlantılı varlıklar için stil tanımlayıcıları korunur. Bu, kullanıcının bağlanan (yani, "montajlanan") dosyadaki çizgi stillerini belirleyebileceği anlamına gelir.
 
