@@ -1,3 +1,20 @@
+## Cizgi Bicimleri/Stilleri
+Bir çizginin veya eğrinin rengini, çizgi genişliğini veya diğer yardımcı çizgi (kozmetik) özelliklerini doğrudan değiştirmek asla mümkün değildir. Bunun yerine, bir öğenin kozmetik özellikleri, o öğe bir çizgi biçimine (stilini) atanarak belirtilebilir. Biçim rengi, çizgi genişliğini, metin yüksekliğini, metin kaynağını, metin dönme açısını ve bir nesnenin ekranda ve dışa aktarılan bir dosyada nasıl görüneceğini (ve olup olmayacağını) belirleyen diğer bazı özellikleri belirtir.
+
+SolveSpace'in temel renk şeması, varsayılan biçimler (stiller) tarafından tanımlanır. Bunları görüntülemek için, Özellik penceresindeki ana ekrandan "`line styles` (_çizgi biçimleri/stilleri_)"ni seçin. Örneğin, çizgilerin varsayılan olarak beyaz, kısıtlamaların mor ve noktaların yeşil olarak belirlendiği yer burasıdır. Varsayılan biçimler değiştirilebilir. Bu değişiklikler kullanıcı yapılandırmasına (Windows'ta kayıt defteri, diğer platformlarda bir .json dosyası) kaydedilecek ve o bilgisayarda açılan tüm dosyalara uygulanacaktır.
+
+![Çizgi Biçimleri](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/35%20Cizgi%20Bicimi.png)
+
+Çizimi güzelleştirmek (Kozmetik) veya başka amaçlar için özel biçimler oluşturmak da mümkündür. (Örneğin, lazer kesiciler, kesilecek gücü ve beslemeyi belirtmek için genellikle bir çizginin rengini kullanır.) Özel bir biçim oluşturmak için stil ekranında "`create a new custom style` (_yeni bir özel stil oluştur_)"ui seçin. Yeni stil, `s-100-new-custom-style` (_s-100-yeni -özel-biçim_) varsayılan adı ile stiller listesinin altında görünecektir.
+
+![Yeni Özel Çizgi Biçimi/Stili](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/36%20Yeni%20Cizgi%20Bicimi.png)
+
+Bir stili değiştirmek için stiller listesindeki bağlantısını tıklayın. Renk, her bileşenin 0 ile 1 arasında olduğu kırmızı, yeşil, mavi seçenekleri olarak belirtilir. Çizgi genişliği piksel, inç veya milimetre olarak belirtilebilir. Çizgi genişliği piksel cinsinden belirtilirse, dışa aktarılan bir dosyadaki çizgi genişliği ekrandaki yakınlaştırma düzeyine bağlı olacaktır. Kullanıcı görüntüyü uzaklaştırırsa (böylece model ekranda daha küçük görünür), geometri küçülür, ancak piksel cinsinden ölçülen çizgiler aynı boyutta kalır; bu, dışa aktarılan dosyadaki modele kıyasla çizgilerin daha kalın görüneceği anlamına gelir.
+
+Öğeler (çizgiler, çemberler veya yaylar gibi) bir çizgi stiline atanabilir. Bunu yapmanın bir yolu, Özellik penceresinde istenen çizgi stilinin ekranına girmek ve ardından istenen objeleri seçmektir. Ardından metin penceresindeki "`assign to style  ...` (_... stilini ata_)" bağlantısını tıklayın. Bunu yapmanın başka bir yolu, varlığa sağ tıklayıp bağlam menüsünü kullanarak stile atamaktır.
+
+![Yeni Çizgi Biçimini Uygula](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/37%20Cizgi%20Bicimi%20Ata.png)
+
 ![Çizgi Biçimleri](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/35%20Cizgi%20Bicimi.png)
 
 Çizimi güzelleştirmek (Kozmetik) veya başka amaçlar için özel biçimler oluşturmak da mümkündür. (Örneğin, lazer kesiciler, kesilecek gücü ve beslemeyi belirtmek için genellikle bir çizginin rengini kullanır.) Özel bir biçim oluşturmak için stil ekranında "`create a new custom style` (_yeni bir özel stil oluştur_)"ui seçin. Yeni stil, `s-100-new-custom-style` (_s-100-yeni -özel-biçim_) varsayılan adı ile stiller listesinin altında görünecektir.
