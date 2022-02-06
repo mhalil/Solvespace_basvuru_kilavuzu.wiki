@@ -35,29 +35,30 @@ Bu gruptaki öğeler kapalı eğriler oluşturmuyorsa ekranda bir hata mesajı g
 
 ![Kapalı olmayan kontur](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/19%20Kapali%20olmayan%20kontur.png)
 
-## Adim Otele (Dogrusal Cogalt)
+## Dogrusal Kopya
 Bu grup, aktif gruptaki geometriyi alır ve düz bir çizgi boyunca birçok kez kopyalar.
-Adım öteleme grubu oluşturulduğunda, bir çalışma düzlemi etkinse, öteleme vektörü bu çalışma düzlemine paralel olmalıdır. Aksi takdirde, öteleme vektörü boş uzayda herhangi bir yere gidebilir.
 
-Oluşturulacak kopya sayısı kullanıcı tarafından belirlenir. Bu değeri değiştirmek için grup sayfasındaki metin penceresindeki [`change` (_değiştir_)] bağlantısını tıklayın. (Şekil 20)
+Doğrusal Kopya grubu oluşturulduğunda, bir çalışma düzlemi etkinse, öteleme vektörü bu çalışma düzlemine paralel olmalıdır. Aksi takdirde, öteleme vektörü boş uzayda herhangi bir yere gidebilir.
 
-Kopyalar tek taraflı veya iki taraflı ötelenebilir. Kopyalar bir tarafa ötelenmişse, orijinal eskiz (taslak), tüm kopyaların solunda (veya üstünde, altında vb.) görünecektir. Kopyalar iki tarafa ötelenmişse, orijinal kopyaların ortasında görünecektir. (Şekil 20 ve 21)
+Oluşturulacak kopya sayısı kullanıcı tarafından belirlenir. Bu değeri değiştirmek için grup sayfasındaki metin penceresindeki [change (değiştir)] bağlantısını tıklayın (Şekil 20)
 
-![Tek Taraflı Adım Ötele](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/20%20Adim%20Otele.png)
+Kopyalar tek taraflı veya çift taraflı ötelenebilir. Kopyalar tek tarafa ötelenmişse, orijinal eskiz (taslak), tüm kopyaların solunda (veya üstünde, altında vb.) görünecektir. Kopyalar çift tarafa ötelenmişse, orijinal eskiz kopyaların ortasında görünecektir. (Şekil 20 ve 21)
 
-![Çift Taraflı Adım Ötele](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/21%202%20tarafli%20Adim%20Otele.png)
+![Tek Taraflı Doğrusal Kopya](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/20%20Dogrusal%20Kopyala.png)
 
-Adımlayarak Ötele komutu ile oluşturulacak kopyalar, orijinalinden veya 1 numaralı kopyadan (copy #1) başlayarak ötelenebilir. Öteleme işlemi, orijinalden başlıyorsa, öteleme orijinali içerecektir. (Yani ötelemenin 1. elemanı her zaman çizilen geometri olacak ve orijinal konumunda üretilecektir.) Öteleme komutu 1 numaralı kopyadan (copy #1) başlıyorsa, orijinal çıktıya dahil edilmez. (Böylece 1 elemanlı bir adım, giriş geometrisinin tek bir kopyasını oluşturur ve kullanıcının bunu uzayda herhangi bir yere çevirmesine olanak tanır.)
+![Çift Taraflı Doğrusal Kopya](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/21%20Cift%20Tarafli%20Dogrusal%20Kopyala.png)
 
-Etkin grup bir eskiz (taslak) çizimiyse (3d çizim, yeni çalışma düzleminde çizim), çizim kademeli olarak tekrarlanır. Bu durumda, kullanıcı tipik olarak bir bölüm çizer, adım atar ve o bölümü tekrar eder ve ardından adımı çıkarır ve tekrar eder.
+Doğrusal Kopya komutu ile oluşturulacak kopyalar, orijinalinden veya 1 numaralı kopyadan (copy #1) başlayarak ötelenebilir. Öteleme işlemi, orijinalden başlıyorsa, öteleme orijinal eskizi içerecektir. (Yani ötelemenin 1. elemanı her zaman çizilen geometri olacak ve orijinal konumunda üretilecektir.) Öteleme komutu 1 numaralı kopyadan (copy #1) başlıyorsa, orijinal eskiz çıktıya dahil edilmez. (Böylece 1 elemanlı bir kopya, giriş geometrisinin tek bir kopyasını oluşturur ve kullanıcının bunu uzayda herhangi bir yere çevirmesine olanak tanır.)
+
+Etkin grup bir eskiz (taslak) çizimiyse, (3d çizim, yeni çalışma düzleminde çizim), çizim kademeli olarak tekrarlanır. Bu durumda, kullanıcı tipik olarak bir bölüm çizer, adım atar ve o bölümü tekrar eder ve ardından adımı çıkarır ve tekrar eder.
 
 Aktif grup bir katı ise (ekstrüde edilmiş, helislenmiş, döndürmüş), katı model adımlanır ve tekrarlanır (adım adım kopyası çıkarılır). Bu durumda, kullanıcı bir bölüm çizecek, bölümü ekstrüde edecek ve ardından ekstrüzyonu adım adım tekrarlayacaktır.
 
 Bazı durumlarda, bu iki olasılık (adım ekstrüzyonla & ekstrüzyonu adımla) eşdeğerdir. Çevirme vektörü kesit düzlemine paralel değilse, o zaman sadece ikinci seçenek çalışacaktır.
 
-![Katıyı doğrusal olarak çoğalt/kopyala](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/22%20Katiyi%20Otele.png)
+![Katıyı doğrusal olarak kopyala](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/22%20Katiyi%20Otele.png)
 
-## Adim Dondur (Dairesel Cogalt)
+## Dairesel Kopya
 Bu grup, aktif gruptaki geometriyi alır ve bir daire boyunca defalarca kopyalar.
 Grubu oluşturmadan önce, kullanıcı dönme eksenini seçmelidir. Bunu yapmanın bir yolu, bir nokta ve bir doğru parçası veya bir normal seçmektir; dönme ekseni noktadan geçer ve doğru parçasına paralel veya normaldir.
 
