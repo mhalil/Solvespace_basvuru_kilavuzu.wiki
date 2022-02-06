@@ -108,18 +108,18 @@ Kesit, eğri boyunca süpürüldüğü için kendi kendisiyle kesişmemelidir. K
 ![Tam Döndürerek Katıla komutu sonrası oluşan Katı Model](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/30%20Tam%20Dondurerek%20Katila.png)
 
 ## Kismi Dondurerek Katila
-Bu grup düz bir çizim alır ve bunu belirli bir eksen etrafında süpürerek bir katı dönüş oluşturur. Bu grup ile Çark grubu arasındaki fark, Döndür komutunun eskizi (çizimi) tam 360 derece süpürmemesidir. Ortaya çıkan katı model, belirli bir açıyla sürüklenebilir veya sınırlandırılabilir. 360 derecenin ötesine sürüklenirse, bu, Çark grubuyla tamamen aynı katıyı oluşturacaktır.
+Bu grup düz bir çizim alır ve bunu belirli bir eksen etrafında süpürerek / döndürerek bir katı model oluşturur. Bu grup ile Tam Döndürerek Katıla grubu arasındaki fark, Kısmi Döndürerek Katıla komutunun eskizi (çizimi) tam 360 derece süpürmemesidir. Ortaya çıkan katı model, belirli bir açıyla sürüklenebilir veya kısıtlanabilir. 360 derecenin ötesine sürüklenirse, bu, Tam Döndürerek Katıla  grubuyla tamamen aynı katıyı oluşturacaktır.
 
-Çark komutu anlatılırken çizilen eskize, döndür komutu uygulanıp kesit belirli bir açıya kadar sürüklenirse oluşan örnek görüntüyü aşağıda görebilirsiniz.
+Tam Döndürerek Katıla komutu anlatılırken çizilen eskize, Kısmi Döndürerek Katıla komutu uygulanıp kesit belirli bir açıya kadar sürüklenirse oluşan örnek görüntüyü aşağıda (Resim 31) görebilirsiniz.
 
-![Döndür komutu sonrası oluşan katı model](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/31%20Dondur.png)
+![Kısmi Döndürerek Katıla komutu sonrası oluşan katı model](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/31%20K%C4%B1smen%20Dondurerek%20Katila.png)
 
 ## Helis
 Bu grup, düz bir çizimi (düzlem yüzeyde yapılan iki boyutlu kapalı kontura sahip bir eskizi) alır ve belirli bir eksen etrafında süpürürken aynı zamanda o eksen boyunca öteler. Sonuç olarak, vida dişleri veya diğer bükülmüş yüzeyleri modellemek için kullanılabilen sarmal bir yüzey oluşur. En yaygın iki yaklaşım, spiral bir şekil oluşturmak için çizim düzleminde bir eksen veya standart ekstrüzyonun bükülmüş bir versiyonu gibi davranan bir şey oluşturmak için çizim düzlemine dik bir eksen kullanmaktır.
 
 ![Helis Yay](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/32%20Helis%20Yay.png)
 
-Bir Helis grubu oluşturulduğunda, sarmalın ekseni boyunca bir yapı hattı da oluşturulacaktır. Bu çizginin uçlarını veya eksen üzerindeki diğer noktaları sürüklemek, sarmal ekstrüzyonun uzunluğunu değiştirecektir. Eksen üzerinde olmayan noktaları sürüklemek, bir `Döndür` grubuna benzer şekilde sarmalın açısını değiştirir. Bir sarmalın açısı, çok uzun spiral şekillerin veya bir cıvata üzerindeki tüm dişlerin tek bir grupta oluşturulmasına izin vermek için 360 dereceden çok daha fazla olabilir.
+Bir Helis grubu oluşturulduğunda, sarmalın ekseni boyunca bir yapı hattı da oluşturulacaktır. Bu çizginin uçlarını veya eksen üzerindeki diğer noktaları sürüklemek, sarmal ekstrüzyonun uzunluğunu değiştirecektir. Eksen üzerinde olmayan noktaları sürüklemek, bir **Kısmi Döndürerek Katıla** grubuna benzer şekilde sarmalın açısını değiştirir. Bir sarmalın açısı, çok uzun spiral şekillerin veya bir cıvata üzerindeki tüm dişlerin tek bir grupta oluşturulmasına izin vermek için 360 dereceden çok daha fazla olabilir.
 
 ![Helis Cıvata](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/33%20Helis%20Civata.png)
 
@@ -134,9 +134,9 @@ Parça ayrıca altı serbestlik dereceli bir 3Dconnexion kontrolör ile dönüş
 
 Ekranın içine veya dışına istenmeyen bir dönüş yapmamaya dikkat edin, çünkü bu hareket kolayca algılanamayabilir.
 
-Parçayı ekrana dik olana en yakın koordinat ekseni (x, y veya z ekseni) etrafında tam olarak doksan derece döndürmek için `Düzenle → İçe Aktarılanları 90° Döndür`'ü seçin. Bağlı gruptaki bir obje seçilirse, o gruptaki parça döndürülür. Bir içe aktarma grubu etkinse, etkin gruptan parça döndürülür.
+Parçayı ekrana dik olana en yakın koordinat ekseni (x, y veya z ekseni) etrafında tam olarak doksan derece döndürmek için `Düzen → İçe Aktarılanları 90° Döndür`'ü seçin. Bağlı gruptaki bir obje seçilirse, o gruptaki parça döndürülür. Bir içe aktarma grubu etkinse, etkin gruptan parça döndürülür.
 
-**Aynı Yön** kısıtlaması, özellikle montaj parçaları bağlanırken kullanışlıdır. Bu tek kısıtlama, bağlantılı parçanın dönüşünü tamamen belirler. (Bağlantılı kısımda bir normal seçin, onu sınırlamak için başka bir normal seçin ve `Sınırlandır → Aynı` Yön'i seçin).
+**Aynı Yön** kısıtlaması, özellikle montaj parçaları bağlanırken kullanışlıdır. Bu tek kısıtlama, bağlantılı parçanın dönüşünü tamamen belirler. (Bağlantılı kısımda bir normal seçin, onu sınırlamak için başka bir normal seçin ve `Kısıtla → Aynı Yön`'ü seçin).
 
 Bağlantılı kısım ayrıca ilişkili bir ölçek faktörüne sahiptir. Bu, parçanın daha küçük veya daha büyük bir versiyonunu bağlamayı mümkün kılar. Ölçek faktörü negatifse, parça ölçek faktörünün mutlak değeri ile ölçeklenir ve aynalanır.
 
@@ -144,7 +144,7 @@ Bağlantılı kısım ayrıca ilişkili bir ölçek faktörüne sahiptir. Bu, pa
 
 SolveSpace ayrıca elektronik tasarım araçlarından baskılı devre kartlarını tanımlayan IDF (.emn) dosyalarını içe aktarma yeteneğine de sahiptir. Bu, muhafazaları tasarlamak ve bir montaj içindeki uyumu kontrol etmek için kullanışlıdır. Çizim objeleri ve devre kartını bir ekstrüzyon oluşturulacak ve ölçüm almak için kullanılabilir.
 
-Dışa aktarım gruplarının özel bir "**solid model as** (_katı model olarak_)" seçeneği vardır: olağan "**birleşim**", "**fark**" ve "**kesişim**"e ek olarak, "birleştirme" seçeneğine sahiptirler. "**Montaj**" seçeneği, birbiriyle karışmaması (engellememesi) gereken parçalar bir montajda birleştirilirken kullanılmalıdır. Montajın karışmadığını doğrulamak için, `Analiz Et → Engelleyen Parçaları Göster`'i seçin.
+Dışa aktarım gruplarının özel bir "**solid model as** (_katı model olarak_)" seçeneği vardır: olağan "**birleşim**", "**fark**" ve "**kesişim**"e ek olarak, "birleştirme" seçeneğine sahiptirler. "**Montaj**" seçeneği, birbiriyle karışmaması (engellememesi) gereken parçalar bir montajda birleştirilirken kullanılmalıdır. Montajın karışmadığını doğrulamak için, `Analiz → Engelleyici Parçaları Göster`'i seçin.
 
 Montaj komutu ile oluşturulan içe aktarma grubu, kapalı bir kontur oluşturan bir çizim içeriyorsa, bu grup, kontur aynı dosya içinde çizilmiş gibi aynı şekilde ekstrüde edilebilir. Bu, A dosyasına bir bölüm çizmenin, bu bölümü B dosyasına içe aktarmanın (bazı keyfi öteleme ve döndürmelerle) ve ardından B dosyasındaki parçanın bir özelliğini oluşturmak için ekstrüde etmenin mümkün olduğu anlamına gelir. A dosyasında yapılacak herhangi bir değişiklik, parça yeniden oluşturulduğunda B dosyasına iletilecektir.
 
