@@ -1,4 +1,4 @@
-![](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/10%20S%C4%B1n%C4%B1rland%C4%B1r%20-%20K%C4%B1s%C4%B1tla.png)
+![](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/10%20Kisitla.png)
 
 ## Genel
 Bir kısıtlama oluşturmak için önce sınırlandırılacak geometriyi seçin. Örneğin, iki nokta arasındaki mesafeyi sınırlandırırken, önce bu iki noktayı seçin. Ardından Sınırlandır menüsünden uygun kısıtlamayı seçin.
