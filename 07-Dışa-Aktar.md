@@ -52,7 +52,7 @@ Bu seçenek, `Dosya → Görüntüyü 2d olarak Dışa Aktar...` ile hemen hemen
 
 3d TelKafes, herhangi bir yüzey veya katı içermez. Bu aktarım seçeneği, genellikle katı parçaların görüntülenmesi veya üretilmesi için uygun değildir. Bunun için bir Üçgensel Mesh (ağ) veya bir NURBS yüzey (STEP) dosyası kullanın.
 
-## Ücgensel Mesh olarak dısa aktar (STL, OBJ)
+## Ucgensel Mesh olarak dısa aktar (STL, OBJ)
 Bu seçenek, tüm parçayı temsil eden bir 3B üçgensel ağ (mesh) oluşturacaktır. Çoğu 3d yazıcının yazılımı da dahil olmak üzere, çoğu 3D CAM yazılımı bir STL dosyasını kabul eder.
 	
 Aktif gruptaki ağ (kafes yapısı) dışa aktarılacaktır; bu, ekranda görüntülenen aynı ağdır (kafes yapısıdır). STL dosyası için koordinat sistemi, parçanın çizildiği koordinat sistemiyle aynıdır. Farklı bir koordinat sistemi kullanmak için (örn. parçayı döndürmek veya çevirmek için), parça istenen konumda olacak şekilde bir montaj oluşturun ve ardından montajın bir STL dosyasını dışa aktarın.
