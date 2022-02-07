@@ -1,7 +1,7 @@
 ## Resim olarak dışa aktar...
 Bu seçenek, ekranda görüntülenenlerin bitmap (vektörel olmayan resim) görüntüsünü  dışa aktarır. Bu işlem, ekran görüntüsü almaya eşdeğerdir. Bu seçenek, insan tarafından okunabilir çıktı üretmek için kullanışlıdır.
 
-D`osya → Resim olarak dışa aktar...`'ı seçin. Görüntü, çoğu grafik yazılımının açabileceği bir **PNG** uzantılı  dosya olarak dışa aktarılır.
+`Dosya → Resim olarak dışa aktar...`'ı seçin. Görüntü, çoğu grafik yazılımının açabileceği bir **PNG** uzantılı  dosya olarak dışa aktarılır.
 
 ## Kesiti 2d olarak dısarı aktar...
 
