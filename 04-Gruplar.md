@@ -79,7 +79,7 @@ Kopyaları tam bir daireden daha az (veya daha fazla) değer boyunca yerleştirm
 
 ![Dairesel olarak kopyala ve Çıkart](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/25%20Dairesel%20Kopya%20Cikart.png)
 
-## Uzatarak Katila (Ekstrude)
+## Uzatarak Katıla (Ekstrude)
 Bu grup düz bir bölüm alır ve onu bir katı oluşturmak için ekstrüde eder, (düzlemi, normali yönünde uzatarak katılar). Düz kısım, Uzatarak Katıla grubu oluşturulduğunda grubun aktif olan kısmından alınır. (Bu genellikle çalışma düzleminde bir çizimdir veya 3B'de bir çizimdir, ancak bir adım ve tekrar da olabilir.)
 
 Eskiz (Çizim) tek taraflı veya çift taraflı (simetrik) ekstrüde edilebilir. Çizim tek taraflı ekstrüde edilirse, oluşan yeni katı parça, orijinal çizimin tamamen üst veya  alt kısmında oluşur. Ekstrüzyon yönünü ve ayrıca ekstrüzyon derinliğini belirlemek için yeni yüzeyde bir noktayı sürükleyin. Ekstrüzyon derinliği yaklaşık olarak doğru göründüğünde, kısıtlamalar kullanılarak tam olarak belirlenebilir. Örneğin, kullanıcı yeni ekstrüde edilmiş kenarlardan birinin uzunluğunu sınırlayabilir.
@@ -96,7 +96,7 @@ Varsayılan olarak, yeni bir ekstrüzyon grubunda hiçbir çalışma düzlemi et
 
 ![Eskizi, YZ Düzleminde Uzatarak Katıla](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/28%20YZ%20Duzleminde%20Uzatarak%20Katila.png)
 
-## Tam Dondurerek Katila
+## Tam Döndürerek Katıla
 Bu grup, düz bir çizimi (düzleme çizilmiş 2 boyutlu kapalı kontura sahip bir eskizi) alır ve bunu belirli bir eksen etrafında süpürerek / döndürerek bir katıya dönüştürür. Tam Döndürerek Katılama grubu oluşturulduğunda aktif olan gruptan kesit alınır , yani aktif grupta çizilen eskiz, Tam Döndürerek Katılama kesit yapısıdır. 
 	
 Tam Döndürerek Katılama grubu oluşturmak için bir çizgiyi seçip `Yeni Grup → Tam döndürerek katıla`'ı seçin (kısayol tuşu: `Shift+L`). Seçilen doğru parçası, dönüş eksenini belirtir. Çark grubu oluşturmanın bir başka yöntemi ise bir nokta ve bir çizgi parçası ya da normal doğrultusu seçmek, sonrasında `Shift+L` kısayolunu kullanmaktır.
@@ -107,7 +107,7 @@ Kesit, eğri boyunca süpürüldüğü için kendi kendisiyle kesişmemelidir. K
 
 ![Tam Döndürerek Katıla komutu sonrası oluşan Katı Model](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/30%20Tam%20Dondurerek%20Katila.png)
 
-## Kismi Dondurerek Katila
+## Kısmi Döndürerek Katıla
 Bu grup düz bir çizim alır ve bunu belirli bir eksen etrafında süpürerek / döndürerek bir katı model oluşturur. Bu grup ile Tam Döndürerek Katıla grubu arasındaki fark, Kısmi Döndürerek Katıla komutunun eskizi (çizimi) tam 360 derece süpürmemesidir. Ortaya çıkan katı model, belirli bir açıyla sürüklenebilir veya kısıtlanabilir. 360 derecenin ötesine sürüklenirse, bu, Tam Döndürerek Katıla  grubuyla tamamen aynı katıyı oluşturacaktır.
 
 Tam Döndürerek Katıla komutu anlatılırken çizilen eskize, Kısmi Döndürerek Katıla komutu uygulanıp kesit belirli bir açıya kadar sürüklenirse oluşan örnek görüntüyü aşağıda (Resim 31) görebilirsiniz.
