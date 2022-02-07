@@ -29,7 +29,7 @@ Parça düzgün eğriler (örneğin çemberler/daireler) içeriyorsa bu eğriler
 
 ![Nüans/Akor (Chord) Toleransı](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/42%20Nuans-akor%20toleransi.png)
 
-## Alani Hesapla
+## Alanı Hesapla
 Bu özellik, geçerli çizimin alanını bildirir. Çizimde kullanılan aktif birimlere bağlı olarak, alan inç kare veya milimetre kare olarak verilir.
 	
 Kavisli (Eğrisel) yapıya ait çizimlerde alan ölçümü/hesabı yapılırken,  parçalı doğrusal çizgi yaklaşımı kullanılarak hesaplama gerçekleştirilir. Bu, bazı hatalara yol açar; bu hatayı azaltmak için daha iyi bir nüans/akor toleransı seçin. Geçerli çizim iyi biçimlendirilmiş bir düzlem eğrisi değilse (örneğin, kapalı bir eğri değilse veya kendisiyle kesişiyorsa), alan tanımlanamadığı için, bir hata bildirilir.
