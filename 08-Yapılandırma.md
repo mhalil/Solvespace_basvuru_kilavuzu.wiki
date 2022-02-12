@@ -80,7 +80,7 @@ Kesici yarıçap telafi değeri, yalnız kırıklı doğrusal parçalarda uygula
 
 ![Kesici Yarıçapı Öteleme Miktarı](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/57%20Kesici%20Y.Cap%20Otele.png)
 
-## 2b (2d) Üçgenleri Gölgeli olarak Dışa Aktar
+## 2b (2d) Uçgenleri Gölgeli olarak Dışa Aktar
 	
 Parçanın görünümü dışa aktarılırken, kullanıcı yalnızca parçanın kenarlarını dışa aktarabilir (tel kafes veya gizli çizgileri kaldırılmış çizim üretmek için) veya kullanıcı parçanın yüzlerinin rengini ve aydınlatmasını göstermek için düz gölgeli yüzeyleri dışa aktarabilir.
 
@@ -102,13 +102,13 @@ Bu ayar ( ``Export Canvas Size`` ), dışa aktarılan herhangi bir 2b (2d) geome
 
 ![Tuval Boyutu Ayarı](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/60%20Tuval%20Boyutu.png)
 
-## Dışa Aktarılan Beyaz Çizgileri Düzelt
+## Dışa Aktarılan Beyaz Cizgileri Düzelt
 	
 Varsayılan olarak, SolveSpace siyah bir arka plan üzerine beyaz çizgiler çizer. Ancak çoğu dışa aktarma dosyası biçimi, beyaz renkli bir arka plan varsayar; Bu, dışa aktarılan beyaz çizgilerin okunaksız olacağı anlamına gelir. Varsayılan olarak, SolveSpace, bu tür bir dosya biçimini dışa aktarırken, herhangi bir beyaz (yaklaşık %75 griden daha açık) renkleri siyah olarak yeniden oluşturacaktır. Bu seçenek (``Fix White Exported Lines``) ile bu davranış devre dışı bırakılabilir.	
 
 ![Dışa Aktarılan Beyaz Çizgileri Düzelt](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/61%20BeyazCizgileri%20Duzelt.png)
 
-## Üçgenlerin Arka Yüzeylerini Kırmızıyla Çiz/Göster
+## Uçgenlerin Arka Yüzeylerini Kırmızıyla Göster
 	
 SolveSpace her zaman katı kabuklarla çalışır. Bu, normal çalışmada, yalnızca bir yüzeyin dışının görünür olması gerektiği anlamına gelir. 
 
