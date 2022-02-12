@@ -14,7 +14,7 @@ Bu durumda, öngörülen mesafe 3B mesafeye eşdeğerdir. Çizgi parçası çal�
 Yine de, öngörülen kısıtlamaları daha karmaşık şekillerde kullanmak mümkündür. Örneğin, kullanıcı çalışma düzlemi A'da bir çizgi parçası oluşturabilir ve projeksiyonunu çalışma düzlemi B'ye sınırlayabilir.
 Kısıtlamalar eskiz üzerinde mor renkle oluşturulmuştur. Bir kısıtlamanın kendisiyle ilişkili bir etiketi varsa (örneğin mesafe veya açı), bu etiket fare ile sürüklenerek yeniden konumlandırılabilir. Boyutu değiştirmek için, etikete çift tıklayın; ekranda yeni değerin girilebileceği bir metin kutusu belirecektir. Değişikliği uygulamak için `Enter`'a, iptal etmek için `ESC`'ye basın.
 
-## Otomatik Kisitlamalar
+## Otomatik Kısıtlamalar
 Yapılandırma ekranında "**enable automatic line constraints** (otomatik çizgi kısıtlamalarını etkinleştir)" etiketli bir seçenek vardır. Bu seçenek işaretliyse ve çizilen  çizgi neredeyse yataysa, çizginin ortasında yatay ve dikey bir kısıtlama (H harfi) belirecek ve çizginin ikinci noktasının yerine tıklandığında kısıtlama  uygulanacaktır. Benzer şekilde, neredeyse dikey bir çizgi çizildiğinde, otomatik olarak bir "V" kısıtlaması görünecektir. Doğru, yatay veya dikeye yeterince yakın değilse, herhangi bir kısıtlama eklenmez. Çizim yaparken `CTRL` tuşunu basılı tutmak da bu özelliği devre dışı bırakacaktır.
 
 ![Otomatik Çizgi Kısıtlaması](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/11%20Otomatik%20sinirla.png)
@@ -24,7 +24,7 @@ Yapılandırma ekranındaki diğer bir seçenek de "**edit newly added dimension
 
 ![Yeni Eklenen Boyutları Düzenle](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/12%20Eklenen%20boyutu%20duzenle.png)
 
-## Cozumlenememe (Cozum Basarisizligi) 
+## Cözumlenememe (Cözum Basarısızlıgı) 
 Bazı durumlarda, çözücü başarısız olur. Bunun nedeni genellikle belirtilen kısıtlamaların tutarsız veya gereksiz olmasıdır. Örneğin, iç açıları 30, 50 ve 90 derece olan bir üçgen tutarsızdır - açıların toplamı 180 değildir, bu nedenle üçgen asla birleştirilemez. Bu bir hatadır.
 İç açıları 30, 50 ve 100 derece ile sınırlandırılmış bir üçgen de bir hatadır. Bu tutarsız değildir, çünkü açıların toplamı 180 derecedir; ama gereksiz, çünkü bu açılardan sadece ikisinin belirtilmesi gerekiyor.
 Çizim tutarsız veya (kısıtlamalar) fazlaysa, grafik penceresinin arka planı (normal siyah renk yerine) kırmızıya boyanır ve özellik penceresinde bir hata görüntülenir:
@@ -34,13 +34,13 @@ Bazı durumlarda, çözücü başarısız olur. Bunun nedeni genellikle belirtil
 SolveSpace kolaylık sağlamak adına, çizimi tekrar tutarlı hale getirmek için kaldırılabilecek bir kısıtlama listesi hesaplar. Bunların hangi kısıtlamalar olduğunu görmek için fareyi özellik penceresindeki bağlantıların üzerine getirin; kısıtlama, grafik penceresinde vurgulanmış olarak görünecektir. Bu listedeki bir veya daha fazla kısıtlamayı silerek kullanıcı, çizimi tekrar tutarlı hale getirebilir.
 Çözücü yakınsayamadığında farklı türde bir hata oluşur. Bu, çözücüde bir kusur olabilir veya imkansız geometri belirtildiği için oluşabilir (örneğin, kenar uzunlukları 3, 4 ve 10 olan bir üçgen; 3 + 4 = 7 < 10). Bu durumda, benzer bir hata mesajı görüntülenir, ancak bir şeyleri düzeltmek için kaldırılacak bir kısıtlama listesi yoktur. Sorun, kısıtlamaları kaldırarak veya düzenleyerek veya `Düzen → Geri Al`'ı seçerek çözülebilir.
 
-## Referans Olculer
+## Referans Olcüler
 ( Menü Yolu: `Sınırlandır → Ölçüyü Referans Yap / Yapma` - Kısayol tuşu: `E` )
 Varsayılan olarak, ölçülendirme geometriyi yönlendirir. Bir çizgi parçası 20,00mm uzunluğa sahip olacak şekilde sınırlandırılmışsa, bu uzunluk doğru olana kadar çizgi parçası değiştirilir.
 Referans ölçülendirme bunun tersidir: Geometri ölçülendirmeyi yönlendirir. Bir çizgi parçasının uzunluğu üzerinde bir referans boyutu varsa, bu uzunluğu serbestçe değiştirmek yine de mümkündür ve boyut, bu uzunluk ne olursa olsun görüntülenir. Referans ölçümlendirme geometriyi kısıtlamaz.
 Bir ölçülendirmeyi referans ölçümlendirmeye dönüştürmek için, `Sınırlandır → Ölçüyü Referans Yap / Yapma`’yı seçin. Görüntülenen uzunluk veya açıya eklenen "**REF**" ibaresi ile bir referans boyuta dönüşür. Bir referans ölçüye çift tıklamak hiçbir şey yapmaz (ölçüyü değiştirmek için metin kutusu görüntülenmez); ölçü kullanıcı tarafından değil geometri tarafından belirlenir, bu nedenle referans ölçü için yeni bir değer girmek anlamlı değildir.
 
-## Ozel Kisitlamalar
+## Ozel Kısıtlamalar
 Belirli bir kısıtlama hakkında bilgi / yardım almak için, öncelikle herhangi bir öğe seçmeden (hiç bir şey seçili olmadan) `Sınırlandır` menüsünden ilgili seçeneği seçin. Seçmiş olduğunuz sınırlandırma seçeneğine ait tüm olasılıkları listeleyen bir hata mesajı görüntülenecektir.
 Genel olarak, öğelerin seçilme sırası önemli değildir. Örneğin, kullanıcı nokta-çizgi arasındaki mesafeyi kısıtlıyorsa, noktayı ve ardından çizgiyi veya çizgiyi ve ardından noktayı seçebilir ve sonuç aynı olur. Bazı istisnalar mevcuttur ve aşağıda belirtilmiştir.
 
@@ -49,7 +49,7 @@ Genel olarak, öğelerin seçilme sırası önemli değildir. Örneğin, kullan�
 Bu kısıtlama, bir yayın veya dairenin çapını ya da bir doğru parçasının uzunluğunu veyahut bir nokta ile başka bir öğe arasındaki mesafeyi belirler.
 Bir nokta ile bir düzlem veya bir nokta ile bir düzlem yüzeyi ya da bir çalışma düzleminde bir nokta ile bir çizgi arasındaki mesafe kısıtlanırken, mesafe işaretlenir. Mesafe, noktanın düzlemin üstünde veya altında olmasına bağlı olarak pozitif veya negatif olabilir. Mesafe çizimde her zaman pozitif olarak gösterilir; diğer tarafa çevirmek için negatif bir değer girin.
 
-## Aci
+## Açı
 ( Menü Yolu: `Sınırlandır → Açı` - Kısayol tuşu: `N` )
 Bu kısıtlama, iki vektör arasındaki açıyı belirler. Vektör, yönü olan herhangi bir şeydir; SolveSpace'de çizgi parçaları ve normaller vektörlerdir. (Yani kısıtlama, iki doğru parçasına ya da bir doğru parçasına ve bir normale veyahut iki normale uygulanabilir.) Açı kısıtlaması hem projeksiyonlu (İzdüşümlü) hem de 3B uzayında mevcuttur.
 Açı daima 0 ile 180 derece arasında olmalıdır. Daha büyük veya daha küçük açılar girilebilir, ancak bunlar 180 derecelik modüle alınacaktır. Ölçülendirmede açı işareti (°) gösterilmez.
@@ -74,18 +74,18 @@ Bu kısıtlama, iki noktanın çakışmasını veya bir noktanın bir eğri üze
 Nokta-çakışma kısıtlaması, hem 3B hem de 2B (2 boyutlu, bir düzlem üzerinde) çizimde mevcuttur. 3B nokta-çakışma kısıtlaması, üç serbestlik derecesini kısıtlar; 2B yalnızca iki tanesini kısıtlar. Bir çalışma düzleminde iki nokta çizilir ve ardından 3B'de çakışık olarak sınırlandırılırsa, bir hata ortaya çıkar - bunlar zaten bir boyutta (düzlemin normal boyutu) çakışıktır, bu nedenle üçüncü kısıtlama denklemi gereksizdir.  (2B’de çizim yapıldığında zaten düzlem koordinatı, bir noktayı kısıtlamış oluyor.)
 Bir noktanın bir daire (veya bir dairenin yayı) üzerine yerleştirilerek kısıtlandığında, gerçek kısıtlama noktayı bu daire boyunca silindirik yüzey üzerinde durmaya zorlar. Nokta ve daire zaten aynı düzlemdeyse (örneğin, her ikisi de aynı çalışma düzleminde çizilmişse), nokta eğri üzerinde durur, aksi halde olmaz.
 
-## Esit Uzunluk / Yarıcap / Aci
+## Esit Uzunluk / Yarıcap / Açı
 ( Menü Yolu: `Sınırlandır → Eşit Uzunluk / Yarıçap / Açı` - Kısayol tuşu: `Q` )
 Bu kısıtlama, iki uzunluğu, açıyı veya yarıçapı eşit olmaya zorlar.
 Eşit açı kısıtlaması, girdi olarak dört vektör gerektirir: iki eşit açı, her bir girdi çifti arasındaki açıdır. Örneğin, A, B, C ve D doğru parçalarını seçin. Kısıtlama, A ve B doğruları arasındaki açıyı, C ve D doğruları arasındaki açıya eşit olmaya zorlar. Yanlış tamamlayıcı açı seçilirse, açı kısıtlaması için olduğu gibi, `Sınırlandır → Diğer Bütünler Açı`'yı seçin. 
 Bir çizgi öğesi ve dairenin bir yayı seçilirse, çizginin uzunluğu yayın uzunluğuna (yarıçapına değil) eşit olmaya zorlanır.
 
-## Uzunluk Orani
+## Uzunluk Oranı
 ( Menü Yolu: `Sınırlandır → Uzunluk Oranı` - Kısayol tuşu: `Z` )
 Bu kısıtlama, iki doğru parçasının uzunlukları arasındaki oranı belirler. Örneğin, A çizgisi ve B çizgisi 2:1 uzunluk oranına sahipse, A 50 mm uzunluğunda ve B 25 mm uzunluğundaysa kısıtlama karşılanır.
 Çizgilerin seçilme sırası önemlidir; A çizgisi B çizgisinden önce seçilirse, oran A'nın uzunluğu: B'nin uzunluğudur.
 
-## Uzunluk Farki
+## Uzunluk Farkı
 ( Menü Yolu: `Sınırlandır → Uzunluk Farkı` - Kısayol tuşu: `J` )
 Bu kısıtlama, iki doğru parçasının uzunlukları arasındaki farkı belirler. Örneğin, A çizgisi ve B çizgisi 5 mm uzunluk farkına sahipse, A 50 mm uzunluğunda ve B 55 mm uzunluğunda veya 45 mm uzunluğundaysa kısıtlama karşılanır.
 Daha kısa olan öğenin kısıtlamasını düzenlerken, negatif bir fark girilebileceğini/yazılabileceğini unutmayın. Aynı zamanda değer, her zaman pozitif bir sayı (mutlak fark) olarak görüntülenir ve pozitif sayıların girilmesi/yazılması "yönü" değiştirmez.
@@ -112,7 +112,7 @@ Bir A birim vektörü ve bir teta açısı verildiğinde, genel olarak A ile bir
 Bu, normal bir 3B açı kısıtlamasının yalnızca bir serbestlik derecesini kısıtlarken, bir 3B paralel kısıtlamanın iki serbestlik derecesini kısıtladığı anlamına gelir.
 Bu kısıtlama aynı zamanda bir doğruyu bir eğriye teğet olmaya zorlayabilir veya iki eğriyi (örneğin bir daire ve bir kübik eğri) birbirine teğet olmaya zorlayabilir. Bunu yapmak için, iki eğrinin bir uç noktasını paylaşması gerekir; bu genellikle bir nokta-çakışma kısıtlaması ile elde edilir. Kısıtlama onları bu noktada da teğet olmaya zorlayacaktır.
 
-## Ayni Yon
+## Aynı Yön
 ( Menü Yolu: `Sınırlandır → Aynı Yön` - Kısayol tuşu: `X` )
 Bu kısıtlama, iki normali (normal doğrultuyu) aynı yönelime sahip olmaya zorlar.
 Normalin bir yönü vardır; bu yönde bir ok olarak çizilir. O okun yönü iki açıyla belirtilebilir. Normal, bu iki açıyı ve bu okla ilgili bükülmeye karşılık gelen bir ek açıyı belirtir.
@@ -125,7 +125,7 @@ Normaller paralel olduğundan, düzlemler paraleldir. Ancak bir düzlem diğerin
 "**Aynı Yön**" kısıtlamasını "**Paralel**" kısıtlamasıyla değiştirirsek, iki çalışma düzlemi aynı olur ve iki yatay çizgi paralel hale gelir.
 Bu sınırlama, bir montaj işlemi oluştururken yararlı bir kısıtlamadır; tek bir "aynı yön" kısıtlaması, bağlantılı bir parçanın dönme serbestlik derecelerinin üçünü de sabitleyecektir.
 
-## Suruklendigi Yerde Montaji Kilitle
+## Suruklendigi Yerde Montajı Kilitle
 ( Menü Yolu: `Sınırlandır → Sürüklendiği Yerde Montajı Kilitle` - Kısayol tuşu: `]` )
 Çözücünün, konumunu değiştirmeyeceği şekilde bir noktayı sınırlayın. Bu, noktanın, üzerinde olduğu (bağlı, sahibi olan) öğeyi veya noktanın kendisini sürükleyerek doğrudan konumun değiştirilmesini engellemez. Çözücüye, noktayı tamamen sınırlandırılmış olarak düşünmesi talimatını verir. Bu, kenarları eşit ve bir noktası kilitli olan bir eşkenar üçgen çizerek kolayca gösterilebilir. Bu kilitli noktanın karşısındaki tarafı sürüklemek konumunu değiştirmez, bunun yerine üçgeni yeniden boyutlandırır.
 
@@ -137,3 +137,11 @@ Bir çalışma düzleminde bir yorum oluşturulursa, metin o çalışma düzlemi
 Varsayılan olarak yorumlar, grupları etkin/aktif olmadığında, diğer tüm kısıtlamalarda olduğu gibi gizlenir. Bir yorum özel bir biçime atanmışsa, bu yorum, biçim (ve grup ve genel olarak kısıtlamalar) gösterildiği sürece, grubu etkin olmadığında bile gösterilecektir.
 
 ![Yeni Yorum Biçimi](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/16%20Yeni%20Yorum%20Bicimi.png)
+
+## gğ
+## GĞ
+## uü
+## UÜ
+## 
+## 
+## 
