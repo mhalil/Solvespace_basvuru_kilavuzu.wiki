@@ -1,26 +1,26 @@
 ![Çizim Öğeleri](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/007%20Cizim%20Ogeleri.png?raw=true)
 
-## Yapi Geometrisi (Yardimci Geometri)
+## Yapı Geometrisi (Yardımcı Geometri)
 Normal çalışmada, kullanıcı bir taslakta çizgi ve eğriler çizer. Bu eğriler üretilecek geometriyi tanımlar; sonuçta parmak freze, lazer veya başka bir kesici alet, bu eğriler boyunca kesecektir.
  
 Bazı durumlarda son kısımda (geometrinin sonuçlanma kısmında) görünmemesi gereken bir çizgi (yardımcı çizgi) çizmekte fayda var. Örneğin, kullanıcı simetrik bir parça için bir merkez çizgisi çizmek isteyebilir; ancak bu merkez çizgisi yalnızca bir kılavuzdur ve aslında CAM verileriyle dışa aktarılmamalıdır. Bu çizgilere (sadece çizgi olmak zorunda değil) Yapı çizgileri (yardımcı çizgier) denir.
 
 Bir öğeyi yalnızca yapı öğesi olarak işaretlemek için `Çizim → Yapıyı Değiştir`'i seçin (Kısayol tuşu `G`). Bir yapı öğesi, ekranda yeşil renkle çizilmesi ve varsayılan olarak dışa aktarma için geometriye (ekstrüde edilecek, tornalanacak veya süpürülecek bölüme) katkıda bulunmaması dışında diğer herhangi bir obje gibi davranacaktır. Ayrıca '`G`' klavye kısayolunu kullanarak yeni bir öğe çizerken yapı geometrisini değiştirebilirsiniz. 
 
-## Referans noktasi
+## Referans noktası
 Bu öeğe, tek bir nokta ile tanımlanır.
 
 Referans noktası oluşturulduğunda bir çalışma düzlemi etkinse, o referans noktası her zaman çalışma düzleminde yer alacaktır. Hiçbir çalışma düzlemi aktif değilse, referans noktası 3d olarak serbest olacaktır. (Bu, örneğin bir çizgi parçasının uç noktaları dahil olmak üzere tüm noktalar için aynı davranıştır.)
 
 Referans noktaları tipik olarak yapı geometrisi olarak kullanılır. Kullanıcı, çizgi bölümlerinin veya diğer öğelerin boyutlandırılmasını basitleştirmek için referans noktalarını yerleştirebilir.
 
-## Calisma Duzlemi
+## Calısma Düzlemi
 Bu varlık bir nokta ve bir normal ile belirtilir. Nokta orijinini, normal ise oryantasyonunu (yönülimi) tanımlar. 
 Bir çalışma düzlemi, 2d'de (2 boyutta) bir taslak çizmeyi mümkün kılar. Bir çalışma düzlemi etkinse, çizilen tüm öğeler o çalışma düzleminde bulunmalıdır.
 
 Açıkça çalışma düzlemleri oluşturmak neredeyse hiç gerekli değildir. Bunun yerine, Yeni Çalışma Düzlemi grubunda yeni bir taslak (çizim) oluşturun.
 
-## Cizgi Parcasi
+## Cizgi Parcası
 Bu öğe, iki uç nokta (çizginin başlangıç ve bitiş noktaları) ile belirtilir. Bir çalışma düzlemi etkinse, iki uç nokta her zaman o çalışma düzleminde bulunur.
 
 Çizgi Parçası (Bölümü / Segmenti) oluşturmak için `Çizim → Çizgi Parçası`'nı seçin ve ardından çizginin bir uç noktasına sol tıklayın. Ardından fare düğmesini bırakın; diğer uç nokta şimdi sürükleniyor.
@@ -47,7 +47,7 @@ Bir çalışma düzlemi etkinse, o zaman merkez noktası o çalışma düzlemind
 
 Hiçbir çalışma düzlemi aktif değilse, o zaman merkez noktası boşlukta serbest vaziyettedir ve dairenin yönünü belirlemek için normal (normali temsil eden oklar) sürüklenebilir (veya sınırlandırılabilir).
 
-## Cember Yayi
+## Cember Yayı
 Bu öğe, merkez noktası, iki uç noktası ve normali ile belirtilir.
 
 Yayı oluşturmak için `Çizim → Çember Yayı`'nı seçin (Kısayol tuşu A) ve ardından uç noktalarından birine sol tıklayın. Ardından fare düğmesini bırakın; fare hareket ettirildiğine diğer uç nokta sürüklenir. Yay oluşturulurken merkez nokta da, tam bir yarım daire oluşturacak şekilde sürükleniyor.
@@ -65,7 +65,7 @@ Komut uygulandığında çizgilerin ilk parçaları yapı çizgileri olacak ve y
 
 Varsayılan olarak, teğet yayın (radyus) yarıçapı otomatik olarak seçilir. Bunu değiştirmek için, hiçbir şey seçilmeden `Çizim → Noktada Teğet Yay`'ı seçin. Özellik penceresinde yarıçapın belirtilebileceği bir ekran görünecektir. Bu ekranda, komut sonrası, orijinal çizgilerin ve eğrilerin korunup korunmayacağını, korunacaksa yapı çizgileriyle değiştirilip değiştirilmeyeceğini (üzerlerine kısıtlamalar koymak istiyorsanız bu yararlı olabilir) veya silinip silinmeyeceğini belirtmek de mümkündür.
 
-## Kubik Bezier Egri
+## Kübik Bezier Egri
 Bu öğe, en az iki eğri-üzerinde nokta ve her bir uçta bir eğri-dışı kontrol noktası ile belirtilir (yani toplamda eğri-dışı iki nokta [eğrinin başlangıç ve bitiş noktaları]). Yalnızca eğri-üzerinde iki nokta varsa, bu bir Bezier kübik bölümdür ve dört nokta tam olarak Bezier kontrol noktalarıdır.
 
 Eğri üzerinde daha fazla nokta varsa, bu, birden fazla Bezier kübik segmentten oluşan sürekli (C2) interpolasyonlu (Yani eğri birbirini sürekli şekilde takip eden ve keskin köşe, kırıklı yapı barındırmayan) eğri olduğunu gösterir. Bu kullanışlı bir eğri türüdür, çünkü bölümlerin birleştiği yerlerde bile her yerde pürüzsüz bir görünüme sahiptir.
@@ -76,7 +76,7 @@ Bezier kübik spline oluşturmak için `Çizim → Bezier Kübik Eğri`'yi seçi
 
 Kapalı bir eğri (teknik olarak, bir "periyodik eğri") oluşturmak için, eğriyi her zamanki gibi oluşturarak başlayın, eğri üzerinde ilave noktalar (yani yeni eğri parçaları) oluşturmak için `sol tıklayın`. Ardından fareyi eğrideki ilk noktanın üzerine getirin ve `sol tıklayın`. Eğri, ilk nokta da dahil olmak üzere her yerde C2 sürekliliğinde (yani pürüzsüz, kırıksız) olacak olan periyodik bir eğriye dönüştürülecektir.
 
-## TrueType Yazi Tipinde Metin
+## TrueType Yazı Tipinde Metin
 Bu öğe, metnin her köşesinde bulunan dört nokta ile tanımlanır. Noktalar arasındaki mesafe metnin yüksekliğini ve genişliğini belirler; aralarındaki çizginin açısı metnin yönünü belirler ve konumları metnin konumunu belirler.
 
 Metni oluşturmak için `Çizim → TrueType Yazı Tipinde Metin` menü yolunu seçin (Kısayol tuşu `T`). Ardından metnin sol üst nokta konumunu belirtmek için  `farenin sol butonu` ile tıklayın. Fareyi hareket ettirdiğinizde Metnin sağ alt noktasının konumu sürüklenir; bu noktayı yerleştirmek / sabitlemek için tekrar `farenin sol butonu`na tıklayın.
@@ -88,7 +88,7 @@ Metnin Yazı tipini değiştirmek için metin öğesini seçin. Özellik Pencere
 ## Resim
 Bu öğe, bir çizime bir bitmap referans görüntüsü yerleştirmek için kullanılabilir. Bu öğe, TrueType Metin öğelerine benzer şekilde, görüntüyü konumlandırmak, sınırlamak ve yönlendirmek için kullanılabilen dört kontrol noktası ile tanımlanır. Görüntü öğeleri, tipik olarak diğer objeleri çizmek veya izlemek için referans olarak kullanılır ve daha sonra kaldırılır. Bu nedenle, Görüntü öğeleri dışa aktarılamaz.
 
-## Ogeleri Bol ve Kirp
+## Ogeleri Böl ve Kırp
 Bazı durumlarda, üst üste binen/çakışan şekiller oluşturarak ve ardından fazla çizgileri kaldırarak/silerek çizim yapmak istenir. Örneğin, bu durumda bir daire ve bir dikdörtgen çizilir; iki kısa çizgi ve kısa yay daha sonra tek bir kapalı şekil oluşturmak için silinir.
 
 ![Öğeleri Böl / Kırp](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/009%20b%C3%B6l%2C%20k%C4%B1rp.png)
