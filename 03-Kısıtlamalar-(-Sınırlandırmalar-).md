@@ -44,7 +44,7 @@ Bir ölçülendirmeyi referans ölçümlendirmeye dönüştürmek için, `Sını
 Belirli bir kısıtlama hakkında bilgi / yardım almak için, öncelikle herhangi bir öğe seçmeden (hiç bir şey seçili olmadan) `Sınırlandır` menüsünden ilgili seçeneği seçin. Seçmiş olduğunuz sınırlandırma seçeneğine ait tüm olasılıkları listeleyen bir hata mesajı görüntülenecektir.
 Genel olarak, öğelerin seçilme sırası önemli değildir. Örneğin, kullanıcı nokta-çizgi arasındaki mesafeyi kısıtlıyorsa, noktayı ve ardından çizgiyi veya çizgiyi ve ardından noktayı seçebilir ve sonuç aynı olur. Bazı istisnalar mevcuttur ve aşağıda belirtilmiştir.
 
-## Mesafe / Çap
+## Mesafe / Cap
 ( Menü Yolu: `Sınırlandır → Mesafe / Çap` - Kısayol tuşu: `D` )
 Bu kısıtlama, bir yayın veya dairenin çapını ya da bir doğru parçasının uzunluğunu veyahut bir nokta ile başka bir öğe arasındaki mesafeyi belirler.
 Bir nokta ile bir düzlem veya bir nokta ile bir düzlem yüzeyi ya da bir çalışma düzleminde bir nokta ile bir çizgi arasındaki mesafe kısıtlanırken, mesafe işaretlenir. Mesafe, noktanın düzlemin üstünde veya altında olmasına bağlı olarak pozitif veya negatif olabilir. Mesafe çizimde her zaman pozitif olarak gösterilir; diğer tarafa çevirmek için negatif bir değer girin.
