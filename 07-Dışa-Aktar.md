@@ -3,7 +3,7 @@ Bu seçenek, ekranda görüntülenenlerin bitmap (vektörel olmayan resim) gör�
 
 `Dosya → Resim olarak dışa aktar...`'ı seçin. Görüntü, çoğu grafik yazılımının açabileceği bir **PNG** uzantılı  dosya olarak dışa aktarılır.
 
-## Kesiti 2d olarak dısarı aktar...
+## Kesiti 2d olarak dışarı aktar...
 
 Bu seçenek, katı modeli belirli bir düzlem boyunca kesecektir. (Ekrana bakıldığında görünen 2 boyutlu çizimin arka planında kalan kısım görünmeyecekir, görünmeyen kısım ile görünen kısmı ayıran hayali düzlemden bahsediliyor.) Bu düzlemde bulunan (Ekrana bakıldığında görünen 2 boyutlu çizimin) katı modeldeki tüm çizgiler ve eğriler dışa aktarılacaktır. Katı modelden bu düzlemde yer almayan çizgiler ve eğriler yok sayılır. Bu seçenek genel olarak, örneğin bir lazer veya su jeti kesicisi için bir 3B modelden 2B CAM verileri oluşturulurken uygundur.
 Bir bölümü dışa aktarmadan önce, parçanın hangi düzleminin dışa aktarılacağını belirtmek gerekir. Bu şu şekilde belirtilebilir:
@@ -28,7 +28,7 @@ Dışa aktarılan dosyanın birimleri, yapılandırma ekranında belirtilebilece
 
 ![Eğrileri parçalı doğrusal olarak](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/46%20Yuzey%20Kesiti.png)
 
-## Görüntüyü 2d olarak dısa aktar...
+## Görüntüyü 2d olarak dışa aktar...
 Bu seçenek, modeli görüntülediğinizde ekrana yansıtıldığı gibi, 3B modeli bir düzleme yansıtacaktır. Projeksiyon düzleminde yer alan çizgiler ve eğriler herhangi bir değişiklik yapılmadan dışa aktarılır; projeksiyon düzleminde yer almayan çizgiler ve eğriler, projeksiyon nedeniyle kısaltılmış görünecektir.
 
 Bu seçenek genellikle vektör formatında, insan tarafından okunabilir bir çizim oluştururken uygundur. Yalnızca katı modeldeki çizgileri değil, tüm çizgileri dışa aktardığı için de yararlıdır; bu nedenle, kullanıcı çizgilerden ve eğrilerden bir eskiz çizerse, ancak bunu katı bir model oluşturmak için ekstrüde etmek istemezse, bu seçeneği kullanarak yalın çizimlerini 2d biçiminde dışa aktarabilir.
@@ -47,7 +47,7 @@ Dışa aktarılan dosyanın birimleri, yapılandırma ekranında belirtilebilece
 	
 Normaller, veri noktaları ve resim öğeleri, vektör biçimleri için dışa aktarılmaz.
 
-## 3d  TelKafes olarak dısa aktar...
+## 3d  TelKafes olarak dışa aktar...
 Bu seçenek, `Dosya → Görüntüyü 2d olarak Dışa Aktar...` ile hemen hemen aynı şekilde davranır; ancak çizgileri ve eğrileri belirtilen 2d düzleme yansıtmak yerine çizgileri ve eğrileri 3d olarak dışa aktarır.
 
 3d TelKafes, herhangi bir yüzey veya katı içermez. Bu aktarım seçeneği, genellikle katı parçaların görüntülenmesi veya üretilmesi için uygun değildir. Bunun için bir Üçgensel Mesh (ağ) veya bir NURBS yüzey (STEP) dosyası kullanın.
@@ -61,7 +61,7 @@ STL dosyasının ölçü birimleri, yapılandırma ekranında belirtilebilecek o
 
 ![Dışa aktarma ölçek faktörü (katsayısı)](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/49%20Olcek%20Faktoru.png)
 
-## Yüzeyleri dısa aktar (STEP)
+## Yüzeyleri dışa aktar (STEP)
 Model, NURBS yüzeyleri olarak temsil ediliyorsa (sadece bir üçgensel ağ olarak değil), kullanıcı bu tam yüzeyleri bir STEP dosyası olarak dışa aktarabilir. Bu tür dışa aktarım işlemi mümkün olduğunda, işlem herhangi bir hata oluşturmadığından dolayı genellikle en iyi seçimdir. Birçok CAM, hızlı prototipleme ve diğer CAD araçları bir STEP dosyasını kabul edecektir.
 	
 Hangi ölçek faktörü/katsayısı uygulanırsa uygulansın, STEP dosyası her zaman milimetre birimlerini gösterecektir.
