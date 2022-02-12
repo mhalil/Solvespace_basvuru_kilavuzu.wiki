@@ -85,7 +85,7 @@ Metnin Yazı tipini değiştirmek için metin öğesini seçin. Özellik Pencere
 
 ![Yazı Tipini ve Metni Değiştir](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/008%20Metni%20degis.png)
 
-## Resim
+## Resim / Görüntü
 Bu öğe, bir çizime bir bitmap referans görüntüsü yerleştirmek için kullanılabilir. Bu öğe, TrueType Metin öğelerine benzer şekilde, görüntüyü konumlandırmak, sınırlamak ve yönlendirmek için kullanılabilen dört kontrol noktası ile tanımlanır. Görüntü öğeleri, tipik olarak diğer objeleri çizmek veya izlemek için referans olarak kullanılır ve daha sonra kaldırılır. Bu nedenle, Görüntü öğeleri dışa aktarılamaz.
 
 ## Ogeleri Böl ve Kırp
