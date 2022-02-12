@@ -132,4 +132,4 @@ Tüm ölçü birimleri, geçerli moda göre inç veya milimetre (veya ilerlemele
 
 G Kodu Parametrelerini (``G Code Parameters``) bu bölümden ayarlayabilirsiniz.
 
-65 - G Kodu Parametreleri
+![G Kodu Parametreleri](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/65%20G%20Kod.png)
