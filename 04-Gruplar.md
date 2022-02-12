@@ -18,7 +18,7 @@ Nihai amaç, genellikle kapalı bölümler (üçgen veya dairesel kesikli bir ka
 
 Gruptaki tüm öğeler kapalı döngüler halinde birleştirilebiliyorsa, bu durumda döngülerin kapsadığı alan çok koyu mavi renkte gölgelenir. Bu, sonraki bir grup tarafından süpürülecek veya ekstrüde edilecek veya döndürülerek katılanacak alandır.
 
-## Yeni Calisma Duzleminde Cizim Yap
+## Yeni Calışma Düzleminde Cizim Yap
 Bu, yeni bir "`3B'de Çizim Yap`"a benzer yeni bir boş grup oluşturur. Aradaki fark, "`Yeni Çalışma Düzleminde Çizim Yap`"ın aynı zamanda bir çalışma düzlemi oluşturmasıdır. Çalışma düzlemi, çizim oluşturulduğunda seçilen objelere göre oluşturulur. Bunlar şunlar olabilir:
 
 **Bir nokta ve iki doğru parçası**
