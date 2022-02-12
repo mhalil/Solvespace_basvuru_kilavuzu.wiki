@@ -1,6 +1,6 @@
-## Kullanıcı / Malzeme Renkleri ( User Color )
+## Kullanıcı / Malzeme Renkleri
 
-**Özellik Penceresi** ekranında, belirli gruplar için (örneğin uzatarak katıla, tam ve kısmi döndürerek katıla) sekiz renkten oluşan bir palet görüntülenir. Bu palet, kullanıcının o grup tarafından oluşturulan herhangi bir yüzeyin rengini seçmesine izin verir.
+**Özellik Penceresi** ekranında, belirli gruplar için (örneğin uzatarak katıla, tam ve kısmi döndürerek katıla) sekiz renkten oluşan bir palet görüntülenir (`User Color (r, g, b)`). Bu palet, kullanıcının o grup tarafından oluşturulan herhangi bir yüzeyin rengini seçmesine izin verir.
 
 Bu sekiz renk, bileşenleri ile burada belirtilmiştir. Bileşenler 0' ile 1.0 aralığında sayı değerleri ile temsil edilir. "0, 0, 0" rengi siyah ve "1, 1, 1" beyazdır. Bileşenler "kırmızı, yeşil, mavi” sırasına göre belirtilmiştir.
 
@@ -8,9 +8,9 @@ Bu sekiz renk, bileşenleri ile burada belirtilmiştir. Bileşenler 0' ile 1.0 a
 
 Palet renklerinde yapılan bir değişiklik, palette varolan bir yüzeyin rengi artık görünmese bile, çizimdeki varolan yüzeylerin rengini değiştirmez.
 
-## Işık Yönleri ( Light Directions )
+## Işık Yönleri
 
-Derinlik izlenimi oluşturmak için 3 boyutlu kısım, simüle edilmiş aydınlatma ile görüntülenir. Yönlü ve ortam ışığı olmak üzere iki tür ışık vardır. Bu ışıkların yönleri ve yoğunlukları kullanıcı tercihine göre değiştirilebilir.
+Derinlik izlenimi oluşturmak için 3 boyutlu kısım, simüle edilmiş aydınlatma ile görüntülenir. Yönlü ve ortam ışığı olmak üzere iki tür ışık vardır. Bu ışıkların yönleri ve yoğunlukları (`Light Directions`) kullanıcı tercihine göre değiştirilebilir.
 
 Işık yönlerinin bir konumu yoktur; sanki çok uzaklardan geliyormuş gibi düşünün, ışığın sadece yönü var. Bu yön "**sağ, üst, ön**" olmak üzere 3 bileşende belirtilmiştir. Ekranın **sağ** tarafından gelen ışık "**1, 0, 0**" ile temsil edilir. Ekranın **solundan** ışık gelmesi isteniyorsa "**-1, 0, 0**" şeklinde ayarlama yapılmalıdır. Ekranın **önünden** gelen ışığı "**0, 0, 1**" ile ifade edebiliriz. Ortam ışığının yönü yoktur ve dolgu ışığı her yönden eşit yoğunlukta etki eder bir görevi görür.
 
@@ -36,11 +36,11 @@ Ağın (Mesh) inceliği, belirtilen en fazla parçalı doğrusal parça sayısı
 
 ![Nüans / Akor (Chord) Toleransı](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/52%20Nuans-Chord%20Toleransi.png)
 
-## Perspektif Faktörü ( Perspective Factor )
+## Perspektif Faktörü
 	
 3 boyutlu bir parçayı ekranda görüntülemek için, çizimin 2 boyutlu olarak yansıtılması gerekir. Ortak seçim, paralel bir izdüşümdür. Paralel izdüşüm yaklaşımında, gerçek hayatta paralel olan herhangi iki çizgi, çizimde de paraleldir. Paralel izdüşüm, aksonometrik izdüşüm olarak da bilinir. İzometrik ve ortografik görünümler paralel izdüşümlerin örnekleridir.
 
-Görüntüyü 2B'ye dönüştürmenin başka bir yolu da perspektif projeksiyonudur. Perspektif projeksiyonda, "kameraya" yakın olan nesneler, uzaktaki nesnelerden daha büyük görünür. Bu, gerçek hayatta paralel olan bazı doğruların çizimde paralel olmayacağı anlamına gelir; temel mantık olarak paralel çizgiler ya da uzantıları kameradan uzaklaştıkça ileride, kaybolan bir noktada birleşecekler.
+Görüntüyü 2B'ye dönüştürmenin başka bir yolu da perspektif projeksiyonudur (`Perspective Factor`). Perspektif projeksiyonda, "kameraya" yakın olan nesneler, uzaktaki nesnelerden daha büyük görünür. Bu, gerçek hayatta paralel olan bazı doğruların çizimde paralel olmayacağı anlamına gelir; temel mantık olarak paralel çizgiler ya da uzantıları kameradan uzaklaştıkça ileride, kaybolan bir noktada birleşecekler.
 
 Aşağıdaki resim bir perspektif projeksiyondur. Tüm kare kesikler aynı boyuttadır, ancak öndekiler (izleyiciye daha yakın olanlar) daha büyük, arkadakiler ise daha küçük gösterilmiştir.
 
