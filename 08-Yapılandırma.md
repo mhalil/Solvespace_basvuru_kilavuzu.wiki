@@ -60,7 +60,7 @@ Varsayılan olarak, SolveSpace paralel (orthographic) bir projeksiyon görüntü
 	
 Bu, ızgara yakalama mesafesinin ( **Snap Grid Spacing** ) inç veya milimetre cinsinden derecesini belirtir. Varsayılan olarak ızgara görüntülenmez; ``Görünüm → Yakalama Izgarasını Göster`` seçilerek gösterilebilir. Noktalar hiçbir zaman ızgaraya otomatik olarak tutturulmaz. Bir noktayı, ızgaraya tutturmak için o noktayı seçin ve ardından ``Düzen → Seçimi Izgaraya Tuttur``'u seçin (Kısayol tuşu: ``. [nokta]``). Yorumlar da (``Kısıtla→ Yorum``) (Kısayol tuşu: ``; [noktalı virgül]``) ızgaraya aynı şekilde tutturulabilir.
 
-## Dışa Aktarım Ölçek Katsayısı
+## Dışa Aktarım Olçek Katsayısı
 	
 Dahili olarak, SolveSpace uzunlukları milimetre cinsinden temsil eder. Geometriyi dışa aktarmadan önce, bu uzunluklar, dışa aktarma ölçek katsayısına ( **Export Scale Factor** ) bölünür. Bu ölçek katsayısı, dışa aktarılan dosyanın birimlerini belirler.
 
@@ -70,7 +70,7 @@ SolveSpace Sağ-El koordinat sisteminde çalışır. Ölçek faktörü negatifse
 
 ![Dışa Aktarım Ölçek Katsayısı (Faktörü)](https://github.com/mhalil/Solvespace_basvuru_kilavuzu/blob/main/grafikler/56%20DisaAktarim-OlcekKatsayisi.png)
 
-## Kesici Yarıçapı Öteleme Miktarı
+## Kesici Yarıçapı Oteleme Miktarı
 	
 Bir 2b (2d) görünümü veya kesiti dışa aktarırken, bu seçenek kesici yarıçap telafi miktarı (tolerans) ( **Cutter Radius Offset** ) uygulamak için kullanılabilir. Dışa aktarılan geometrideki tüm eğriler, belirtilen yarıçapla ötelenir/kaydırılır. Bu, bazı durumlarda özel CAM yazılımı olmadan çalışmayı mümkün kılabilir.
 
