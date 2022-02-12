@@ -40,7 +40,7 @@ Varsayılan olarak, ölçülendirme geometriyi yönlendirir. Bir çizgi parças�
 Referans ölçülendirme bunun tersidir: Geometri ölçülendirmeyi yönlendirir. Bir çizgi parçasının uzunluğu üzerinde bir referans boyutu varsa, bu uzunluğu serbestçe değiştirmek yine de mümkündür ve boyut, bu uzunluk ne olursa olsun görüntülenir. Referans ölçümlendirme geometriyi kısıtlamaz.
 Bir ölçülendirmeyi referans ölçümlendirmeye dönüştürmek için, `Sınırlandır → Ölçüyü Referans Yap / Yapma`’yı seçin. Görüntülenen uzunluk veya açıya eklenen "**REF**" ibaresi ile bir referans boyuta dönüşür. Bir referans ölçüye çift tıklamak hiçbir şey yapmaz (ölçüyü değiştirmek için metin kutusu görüntülenmez); ölçü kullanıcı tarafından değil geometri tarafından belirlenir, bu nedenle referans ölçü için yeni bir değer girmek anlamlı değildir.
 
-## Özel Kısıtlamalar
+## Ozel Kısıtlamalar
 Belirli bir kısıtlama hakkında bilgi / yardım almak için, öncelikle herhangi bir öğe seçmeden (hiç bir şey seçili olmadan) `Sınırlandır` menüsünden ilgili seçeneği seçin. Seçmiş olduğunuz sınırlandırma seçeneğine ait tüm olasılıkları listeleyen bir hata mesajı görüntülenecektir.
 Genel olarak, öğelerin seçilme sırası önemli değildir. Örneğin, kullanıcı nokta-çizgi arasındaki mesafeyi kısıtlıyorsa, noktayı ve ardından çizgiyi veya çizgiyi ve ardından noktayı seçebilir ve sonuç aynı olur. Bazı istisnalar mevcuttur ve aşağıda belirtilmiştir.
 
